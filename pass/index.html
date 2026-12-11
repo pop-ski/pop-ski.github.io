@@ -1,0 +1,1782 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>팝스키 11회 시즌 렌탈권 | POP SKI</title>
+<meta name="description" content="팝스키 26/27 시즌 11회 렌탈권(10+1). 남은 이용 횟수와 스탬프를 확인하고, 매장 직원이 PIN으로 1회씩 차감합니다.">
+<meta name="theme-color" content="#111214">
+<meta name="apple-mobile-web-app-title" content="팝스키 이용권">
+<meta property="og:type" content="website">
+<meta property="og:title" content="팝스키 11회 시즌 렌탈권">
+<meta property="og:description" content="26/27 시즌 10+1 (11회) 시즌 렌탈권 · 팝스키 POP SKI">
+<meta property="og:image" content="https://pop-ski.github.io/assets/store_hero.jpg">
+<meta property="og:locale" content="ko_KR">
+<link rel="stylesheet" href="../assets/spacegrotesk.css">
+<link rel="stylesheet" href="../assets/pretendard.css">
+<style>
+/* ===================== tokens ===================== */
+:root{
+  --ink:#111214;
+  --ink-70:#3A3F47;
+  --slate:#5A606B;
+  --slate-2:#8A909B;
+  --line:rgba(17,18,20,.10);
+  --line-2:rgba(17,18,20,.16);
+  --white:#FFFFFF;
+  --surface:#F8F9FA;
+  --steel:#ECEEF1;
+  --steel-2:#E2E5E9;
+  --lime:#CBFF00;
+  --lime-deep:#B6E600;
+  --r-lg:22px;
+  --r:16px;
+  --r-sm:12px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --app:520px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:linear-gradient(180deg,#F4F5F7 0%,#E9EBEF 100%);
+  color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+h1,h2,h3,h4,p,ul,ol,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+em{font-style:normal}
+::selection{background:var(--lime);color:var(--ink)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:6px}
+.dsp{font-family:"Space Grotesk",Pretendard,sans-serif;font-feature-settings:"ss01"}
+.mono{font-family:"Space Grotesk",Pretendard,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.hidden{display:none !important}
+
+/* ===================== shell ===================== */
+.app{
+  position:relative;width:100%;max-width:var(--app);margin:0 auto;min-height:100vh;
+  background:var(--white);border-left:1px solid var(--line);border-right:1px solid var(--line);
+  padding-bottom:calc(84px + env(safe-area-inset-bottom));
+}
+.topbar{
+  position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:13px 18px;background:rgba(255,255,255,.9);
+  backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.badge{
+  display:inline-flex;align-items:baseline;gap:3px;background:var(--ink);color:#fff;border-radius:9px;
+  padding:7px 10px 8px;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:15px;
+  letter-spacing:.01em;line-height:1;flex:none;
+}
+.badge .s{color:var(--lime)}
+.brand-kr{display:flex;flex-direction:column;gap:1px;padding-left:10px;border-left:1px solid var(--line);min-width:0}
+.brand-kr b{font-size:12.5px;font-weight:700;letter-spacing:-.01em;line-height:1.2}
+.brand-kr span{font-size:9.5px;letter-spacing:.1em;color:var(--slate-2);line-height:1.3;white-space:nowrap}
+.season-pill{
+  display:inline-flex;align-items:center;gap:7px;flex:none;
+  border:1px solid var(--line-2);border-radius:999px;padding:6px 11px;
+  font-family:"Space Grotesk",sans-serif;font-size:10px;font-weight:600;letter-spacing:.16em;color:var(--ink);
+}
+.season-pill i{width:6px;height:6px;border-radius:50%;background:var(--lime);border:1px solid var(--line-2);flex:none}
+
+main{padding:0}
+.view{padding:22px 18px 8px}
+.view-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:16px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:"Space Grotesk",sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--slate)}
+.eyebrow::before{content:"";width:7px;height:7px;background:var(--lime);flex:none}
+.view-head h1{margin-top:7px;font-size:26px;line-height:1.15;letter-spacing:-.045em;font-weight:800}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:6px;flex:none;
+  border:1px solid var(--line-2);border-radius:999px;padding:8px 12px;
+  font-size:12px;font-weight:700;color:var(--ink-70);background:#fff;letter-spacing:-.01em;
+  transition:border-color .2s,color .2s;
+}
+.mini-btn:hover{border-color:var(--ink);color:var(--ink)}
+.mini-btn svg{width:13px;height:13px}
+
+/* ===================== pass card ===================== */
+.pass{
+  position:relative;overflow:hidden;border-radius:var(--r-lg);color:#fff;
+  background:linear-gradient(148deg,#1B1D21 0%,#111214 46%,#0A0B0D 100%);
+  border:1px solid rgba(255,255,255,.10);
+  box-shadow:0 26px 60px -34px rgba(17,18,20,.85),inset 0 1px 0 rgba(255,255,255,.08);
+  padding:20px 20px 18px;
+}
+.pass::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(340px 200px at 92% -8%,rgba(203,255,0,.22),transparent 66%),
+    radial-gradient(220px 160px at -6% 108%,rgba(255,255,255,.10),transparent 70%);
+}
+.pass::after{
+  content:"";position:absolute;left:0;right:0;top:0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);
+}
+.pass > *{position:relative}
+.p-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.p-badge{
+  display:inline-flex;align-items:baseline;gap:3px;border:1px solid rgba(255,255,255,.22);
+  border-radius:7px;padding:4px 7px 5px;font-family:"Space Grotesk",sans-serif;font-weight:700;
+  font-size:11.5px;letter-spacing:.02em;line-height:1;color:#fff;
+}
+.p-badge .s{color:var(--lime)}
+.p-season{font-family:"Space Grotesk",sans-serif;font-size:9.5px;font-weight:600;letter-spacing:.2em;color:#8E949E}
+.p-kicker{margin-top:18px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11.5px;font-weight:600;letter-spacing:-.01em;color:#A9AFB9}
+.p-kicker b{color:var(--lime);font-weight:700}
+.p-punch{
+  display:inline-flex;align-items:center;gap:4px;background:var(--lime);color:var(--ink);
+  border-radius:5px;padding:2px 6px;font-family:"Space Grotesk",sans-serif;font-size:9.5px;font-weight:700;letter-spacing:.06em;
+}
+.p-name{margin-top:8px;font-size:27px;line-height:1.1;letter-spacing:-.045em;font-weight:800}
+.p-name small{font-size:13px;font-weight:600;color:#A9AFB9;letter-spacing:-.01em;margin-left:2px}
+.p-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px 10px;margin-top:18px}
+.p-meta > div{min-width:0}
+.p-meta .wide{grid-column:1/-1}
+.p-meta span{display:block;font-family:"Space Grotesk",sans-serif;font-size:8.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#7C828B}
+.p-meta strong{display:block;margin-top:3px;font-size:12.5px;font-weight:600;color:#F2F4F6;letter-spacing:-.01em;line-height:1.45}
+.p-meta strong em{display:block;font-size:11px;font-weight:500;color:#8E949E;letter-spacing:0}
+.p-div{height:1px;margin:16px -20px 14px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.22) 0 5px,transparent 5px 10px)}
+.p-remain{display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap}
+.p-num{display:flex;align-items:baseline;gap:5px;line-height:1;flex:none}
+.p-num b{font-family:"Space Grotesk",sans-serif;font-size:46px;font-weight:700;letter-spacing:-.05em;color:var(--lime)}
+.p-num span{font-family:"Space Grotesk",sans-serif;font-size:13px;font-weight:600;color:#A9AFB9}
+.p-copy{flex:1;min-width:96px;font-size:11.5px;font-weight:600;color:#E7EAEE;letter-spacing:-.01em;line-height:1.35;padding-bottom:3px}
+.p-copy em{display:block;font-size:10.5px;font-weight:500;color:#8E949E;margin-top:2px}
+.pill{
+  display:inline-flex;align-items:center;gap:5px;flex:none;
+  border-radius:999px;padding:5px 9px;font-size:10px;font-weight:700;letter-spacing:.01em;
+  border:1px solid rgba(255,255,255,.24);color:#E7EAEE;background:rgba(255,255,255,.06);
+  margin-bottom:2px;
+}
+.pill.ok{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.pill.bonus{background:rgba(203,255,0,.14);border-color:rgba(203,255,0,.6);color:var(--lime)}
+.pill.bad{background:rgba(255,255,255,.06);color:#C9CDD4;border-color:rgba(255,255,255,.18)}
+
+/* ===================== cards ===================== */
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-top:12px}
+.card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:12px}
+.card-head h3{font-size:14.5px;font-weight:700;letter-spacing:-.02em}
+.card-head p{margin-top:3px;font-size:11.5px;color:var(--slate);letter-spacing:-.01em}
+.card-total{font-family:"Space Grotesk",sans-serif;font-size:12px;font-weight:600;color:var(--slate-2);flex:none;padding-top:2px}
+.card-total b{color:var(--ink);font-size:15px;font-weight:700}
+.bonus-chip{
+  display:inline-flex;align-items:center;gap:4px;background:var(--lime);color:var(--ink);
+  border-radius:5px;padding:3px 6px;font-family:"Space Grotesk",sans-serif;font-size:9.5px;font-weight:700;letter-spacing:.04em;
+  vertical-align:2px;margin-left:4px;
+}
+
+/* ===================== stamps ===================== */
+.stamps{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.stamp{
+  position:relative;aspect-ratio:1;border-radius:var(--r-sm);border:1px dashed var(--line-2);
+  background:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  color:var(--slate-2);transition:transform .3s var(--ease);
+}
+.stamp .n{font-family:"Space Grotesk",sans-serif;font-size:12.5px;font-weight:600;line-height:1}
+.stamp svg{width:19px;height:19px}
+.stamp .d{font-family:"Space Grotesk",sans-serif;font-size:9.5px;font-weight:600;line-height:1}
+.stamp.used{background:var(--lime);border:1px solid var(--lime-deep);color:var(--ink);box-shadow:inset 0 0 0 1px rgba(255,255,255,.4)}
+.stamp.used .d{color:rgba(17,18,20,.72)}
+.stamp.next{border:2px solid var(--ink);background:#fff}
+.stamp.next .n{color:var(--ink);font-size:13px}
+.stamp.next::after{
+  content:"";position:absolute;left:50%;bottom:7px;width:3px;height:3px;border-radius:50%;
+  background:var(--lime-deep);transform:translateX(-50%);
+}
+.stamp.is-new{animation:pop .5s var(--ease)}
+@keyframes pop{0%{transform:scale(.7);opacity:.4}60%{transform:scale(1.06)}100%{transform:scale(1)}}
+.bonus{
+  grid-column:1/-1;display:flex;align-items:center;gap:10px;
+  border-radius:var(--r-sm);border:1.5px dashed rgba(150,190,0,.65);background:rgba(203,255,0,.10);
+  padding:10px 12px;margin-top:1px;
+}
+.bonus .bn{font-family:"Space Grotesk",sans-serif;font-size:15px;font-weight:700;color:#6E7F00;line-height:1;flex:none;width:22px}
+.bonus .bc{flex:1;min-width:0;line-height:1.25}
+.bonus .bc b{display:block;font-family:"Space Grotesk",sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--ink)}
+.bonus .bc em{display:block;font-size:10.5px;color:var(--slate);letter-spacing:-.01em;margin-top:2px}
+.bonus .bs{font-family:"Space Grotesk",sans-serif;font-size:11px;font-weight:700;color:#6E7F00;flex:none}
+.bonus.used{background:var(--lime);border:1px solid var(--lime-deep)}
+.bonus.used .bn,.bonus.used .bs{color:var(--ink)}
+.bonus.used .bc em{color:rgba(17,18,20,.66)}
+.bonus.used .bs{display:inline-flex;align-items:center;gap:4px}
+.bonus.used .bs svg{width:13px;height:13px}
+
+/* ===================== lock / footnote ===================== */
+.lock-card{margin-top:12px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);padding:14px}
+.lock-line{display:flex;gap:11px;align-items:flex-start}
+.lock-ic{
+  width:34px;height:34px;border-radius:10px;background:#fff;border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;flex:none;color:var(--ink);
+}
+.lock-ic svg{width:16px;height:16px}
+.lock-copy strong{display:block;font-size:13px;font-weight:700;letter-spacing:-.02em}
+.lock-copy p{margin-top:3px;font-size:11.5px;line-height:1.6;color:var(--slate);letter-spacing:-.01em}
+.footnote{margin:16px 2px 0;font-size:11px;line-height:1.75;color:var(--slate-2);letter-spacing:-.01em}
+.footnote b{color:var(--slate);font-weight:700}
+.footnote a{border-bottom:1px solid var(--line-2)}
+.footnote a:hover{border-color:var(--ink);color:var(--ink)}
+
+/* ===================== buttons ===================== */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:46px;padding:0 18px;
+  border-radius:999px;border:1px solid transparent;font-size:13.5px;font-weight:700;letter-spacing:-.01em;
+  white-space:nowrap;transition:transform .2s var(--ease),background .2s,border-color .2s,color .2s;text-align:center;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn:disabled{opacity:.42;cursor:default;transform:none}
+.btn svg{width:14px;height:14px;flex:none}
+.btn-ink{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn-ink:hover{background:#000}
+.btn-lime{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.btn-lime:hover{background:var(--lime-deep);border-color:var(--lime-deep)}
+.btn-line{background:#fff;color:var(--ink);border-color:var(--line-2)}
+.btn-line:hover{border-color:var(--ink)}
+.btn-steel{background:var(--steel);color:var(--ink);border-color:var(--steel)}
+.btn-steel:hover{background:var(--steel-2);border-color:var(--steel-2)}
+.btn-danger{background:#fff;color:#B42318;border-color:#F1C9C4}
+.btn-danger:hover{background:#FEF3F2}
+.btn-sm{min-height:38px;padding:0 13px;font-size:12.5px;border-radius:10px}
+.w-full{width:100%}
+.mt{margin-top:14px}
+.mt-s{margin-top:8px}
+
+/* ===================== staff ===================== */
+.lock-screen{text-align:center;padding:34px 8px 24px}
+.lock-orb{
+  width:62px;height:62px;margin:0 auto 16px;border-radius:20px;display:flex;align-items:center;justify-content:center;
+  background:var(--ink);color:var(--lime);box-shadow:0 18px 40px -22px rgba(17,18,20,.9);
+}
+.lock-orb svg{width:26px;height:26px}
+.lock-screen h2{font-size:19px;font-weight:800;letter-spacing:-.04em}
+.lock-screen p{margin:8px auto 20px;max-width:32ch;word-break:keep-all;font-size:12.5px;line-height:1.7;color:var(--slate);letter-spacing:-.01em}
+.lock-screen p b{color:var(--ink);font-weight:700}
+.lock-screen .btn{max-width:280px;margin:0 auto}
+.staff-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.staff-title{display:flex;align-items:center;gap:8px}
+.live-dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(203,255,0,.18);flex:none}
+.staff-title h2{font-size:19px;font-weight:800;letter-spacing:-.045em}
+.staff-head-actions{display:flex;gap:6px}
+.chip-btn{
+  border:1px solid var(--line-2);background:#fff;border-radius:999px;padding:7px 12px;
+  font-size:12px;font-weight:700;color:var(--ink-70);transition:border-color .2s,color .2s;
+}
+.chip-btn:hover{border-color:var(--ink);color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:11px 10px;text-align:center}
+.stat span{display:block;font-size:10px;font-weight:600;color:var(--slate);letter-spacing:-.01em}
+.stat b{display:inline-block;margin-top:3px;font-family:"Space Grotesk",sans-serif;font-size:21px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.stat em{font-family:"Space Grotesk",sans-serif;font-size:10px;font-weight:600;color:var(--slate-2);margin-left:2px}
+.search{position:relative;margin-bottom:12px}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--slate-2)}
+.search input{
+  width:100%;height:46px;border:1px solid var(--line-2);border-radius:var(--r-sm);background:#fff;
+  padding:0 14px 0 40px;font-size:13.5px;font-family:inherit;color:var(--ink);letter-spacing:-.01em;
+}
+.search input::placeholder{color:var(--slate-2);font-size:12.5px}
+.search input:focus{outline:none;border-color:var(--ink)}
+.undo-banner{
+  display:flex;align-items:center;gap:9px;background:var(--ink);color:#F2F4F6;border-radius:var(--r-sm);
+  padding:10px 12px;margin-bottom:12px;font-size:11.5px;letter-spacing:-.01em;
+}
+.undo-dot{width:6px;height:6px;border-radius:50%;background:var(--lime);flex:none}
+.undo-banner #undoText{flex:1;min-width:0}
+.undo-banner b{color:#fff}
+.undo-banner button{color:var(--lime);font-size:11.5px;font-weight:800;flex:none}
+.list-head{display:flex;align-items:center;justify-content:space-between;margin:2px 2px 8px}
+.list-head span{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--slate-2);font-family:"Space Grotesk",sans-serif}
+.list-head em{font-size:11.5px;color:var(--slate);font-weight:600}
+.cust{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:13px;margin-bottom:12px;transition:border-color .2s,box-shadow .25s}
+.cust:hover{border-color:var(--line-2)}
+.cust-top{display:flex;align-items:center;gap:10px}
+.avatar{
+  width:36px;height:36px;border-radius:11px;background:var(--ink);color:var(--lime);flex:none;
+  display:inline-flex;align-items:center;justify-content:center;font-size:13.5px;font-weight:800;letter-spacing:-.02em;
+}
+.avatar.lite{background:var(--steel);color:var(--ink)}
+.cust-id{flex:1;min-width:0}
+.cust-id strong{display:block;font-size:14px;font-weight:700;letter-spacing:-.025em;line-height:1.3}
+.cust-id span{display:block;font-size:11px;color:var(--slate);letter-spacing:-.01em;line-height:1.35;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chip{
+  display:inline-flex;align-items:baseline;gap:1px;flex:none;border-radius:8px;padding:5px 8px;
+  background:var(--surface);border:1px solid var(--line);
+}
+.chip b{font-family:"Space Grotesk",sans-serif;font-size:15px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.chip em{font-family:"Space Grotesk",sans-serif;font-size:9.5px;font-weight:600;color:var(--slate-2);line-height:1}
+.chip.warn{background:rgba(203,255,0,.16);border-color:rgba(150,190,0,.5)}
+.chip.warn b{color:#5C6B00}
+.chip.out{background:var(--steel);border-color:var(--line)}
+.chip.out b{font-family:Pretendard,sans-serif;font-size:11px;font-weight:700;color:var(--slate)}
+.dots{display:flex;gap:3px;margin:9px 0 10px}
+.dots i{flex:1;height:3px;border-radius:2px;background:var(--steel-2)}
+.dots i.on{background:var(--ink)}
+.dots i.bonus{background:var(--lime);border:1px solid var(--lime-deep)}
+.cust-act{display:flex;gap:6px}
+.cust-act .btn{flex:1;min-height:36px;font-size:12px;padding:0 6px}
+.empty-list{padding:24px 12px;text-align:center;font-size:12.5px;line-height:1.7;color:var(--slate);border:1px dashed var(--line-2);border-radius:var(--r);letter-spacing:-.01em}
+.staff-foot{margin:14px 2px 4px;font-size:11px;line-height:1.7;color:var(--slate-2);letter-spacing:-.01em}
+
+.fab{
+  position:fixed;bottom:calc(96px + env(safe-area-inset-bottom));z-index:45;
+  right:calc(50% - min(50vw, calc(var(--app) / 2)) + 18px);
+  width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--lime);
+  display:none;align-items:center;justify-content:center;
+  box-shadow:0 18px 34px -14px rgba(17,18,20,.75);transition:transform .2s var(--ease),background .2s;
+}
+.fab.show{display:inline-flex}
+.fab:hover{transform:translateY(-2px);background:#000}
+.fab svg{width:20px;height:20px}
+
+.tabbar{
+  position:fixed;bottom:0;left:50%;transform:translateX(-50%);z-index:50;
+  width:100%;max-width:var(--app);display:grid;grid-template-columns:1fr 1fr;
+  background:rgba(255,255,255,.94);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);
+  border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom));
+}
+.tab{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  padding:6px 4px;border-radius:12px;font-size:10.5px;font-weight:700;letter-spacing:-.01em;color:var(--slate-2);
+  transition:color .2s,background .2s;position:relative;
+}
+.tab svg{width:19px;height:19px}
+.tab.active{color:var(--ink);background:var(--surface)}
+.tab.active::after{content:"";position:absolute;top:2px;width:16px;height:2px;border-radius:2px;background:var(--lime)}
+
+/* ===================== sheets ===================== */
+.scrim{position:fixed;inset:0;background:rgba(17,18,20,.44);backdrop-filter:blur(2px);z-index:60;opacity:0;pointer-events:none;transition:opacity .25s ease}
+.scrim.show{opacity:1;pointer-events:auto}
+body.sheet-open{overflow:hidden}
+.sheet{
+  position:fixed;left:50%;bottom:0;z-index:70;width:100%;max-width:var(--app);
+  transform:translate(-50%,100%);transition:transform .34s var(--ease);
+  background:#fff;border-radius:20px 20px 0 0;border:1px solid var(--line);border-bottom:0;
+  max-height:92vh;overflow-y:auto;padding:8px 18px calc(22px + env(safe-area-inset-bottom));
+  box-shadow:0 -24px 60px -30px rgba(17,18,20,.45);
+}
+.sheet.open{transform:translate(-50%,0)}
+.sheet-grab{width:38px;height:4px;border-radius:99px;background:var(--steel-2);margin:4px auto 12px}
+.sheet-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
+.sheet-title{font-size:17px;font-weight:800;letter-spacing:-.035em;line-height:1.25}
+.sheet-sub{margin-top:4px;font-size:11.5px;line-height:1.6;color:var(--slate);letter-spacing:-.01em;word-break:keep-all}
+.sheet-note{margin-top:14px;font-size:11px;line-height:1.7;color:var(--slate-2);letter-spacing:-.01em}
+.sheet-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.icon-btn{
+  width:32px;height:32px;border-radius:10px;border:1px solid var(--line);display:flex;align-items:center;
+  justify-content:center;flex:none;color:var(--slate);background:#fff;transition:border-color .2s,color .2s;
+}
+.icon-btn:hover{border-color:var(--ink);color:var(--ink)}
+.icon-btn svg{width:14px;height:14px}
+
+.pin-dots{display:flex;justify-content:center;gap:12px;margin:6px 0 4px}
+.pin-dots i{width:13px;height:13px;border-radius:50%;border:1.5px solid var(--line-2);background:#fff;transition:background .15s,border-color .15s,transform .15s}
+.pin-dots i.on{background:var(--ink);border-color:var(--ink);transform:scale(1.06)}
+.pin-dots.shake{animation:shake .38s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.pin-error{height:16px;margin:8px 0 2px;text-align:center;font-size:11.5px;font-weight:600;color:#B42318;opacity:0;transition:opacity .2s}
+.pin-error.show{opacity:1}
+.keypad{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.key{
+  height:54px;border-radius:14px;background:var(--surface);border:1px solid var(--line);
+  font-family:"Space Grotesk",sans-serif;font-size:20px;font-weight:600;letter-spacing:.02em;color:var(--ink);
+  transition:background .15s,transform .1s;
+}
+.key:hover{background:var(--steel)}
+.key:active{transform:scale(.97);background:var(--steel-2)}
+.key-muted{font-family:Pretendard,sans-serif;font-size:12.5px;font-weight:700;color:var(--slate);background:#fff}
+.pin-note{margin-top:12px;text-align:center;font-size:10.5px;color:var(--slate-2);letter-spacing:-.01em}
+
+.field{margin-bottom:12px}
+.field label{display:block;font-size:11px;font-weight:700;color:var(--slate);letter-spacing:-.01em;margin-bottom:5px}
+.field label .opt{color:var(--slate-2);font-weight:600}
+.input{
+  width:100%;height:46px;border:1px solid var(--line-2);border-radius:var(--r-sm);background:#fff;
+  padding:0 13px;font-family:inherit;font-size:14px;color:var(--ink);letter-spacing:-.01em;
+}
+.input:focus{outline:none;border-color:var(--ink)}
+select.input{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--slate) 50%),linear-gradient(135deg,var(--slate) 50%,transparent 50%);background-position:calc(100% - 17px) 20px,calc(100% - 12px) 20px;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
+.form-error{min-height:0;margin:0 0 4px;font-size:11.5px;font-weight:600;color:#B42318;display:none}
+.form-error.show{display:block;margin-bottom:8px}
+.confirm-hero{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:13px}
+.confirm-icon{width:38px;height:38px;border-radius:12px;background:var(--ink);color:var(--lime);display:flex;align-items:center;justify-content:center;flex:none}
+.confirm-icon svg{width:18px;height:18px}
+.confirm-hero strong{font-size:14px;font-weight:700;letter-spacing:-.02em}
+.confirm-hero p{margin-top:2px;font-size:11px;line-height:1.55;color:var(--slate);letter-spacing:-.01em}
+.remain-flow{display:flex;align-items:center;gap:8px;margin:12px 0 14px}
+.flow-cell{flex:1;background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);padding:10px;text-align:center}
+.flow-cell span{display:block;font-size:10px;color:var(--slate);font-weight:600}
+.flow-cell b{display:block;margin-top:2px;font-family:"Space Grotesk",sans-serif;font-size:19px;font-weight:700;letter-spacing:-.03em}
+.flow-cell.after{background:rgba(203,255,0,.16);border-color:rgba(150,190,0,.55)}
+.flow-arrow{color:var(--slate-2);font-size:14px;flex:none}
+.url-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:10px}
+.url-text{
+  width:100%;border:0;background:#fff;border-radius:8px;padding:9px 10px;resize:none;
+  font-family:"Space Grotesk",monospace;font-size:11.5px;line-height:1.55;color:var(--ink);
+  border:1px solid var(--line);word-break:break-all;
+}
+.link-lead{margin:12px 0;font-size:11.5px;line-height:1.7;color:var(--slate);letter-spacing:-.01em}
+.guide-box{border:1px solid var(--line);border-radius:var(--r-sm);padding:12px;background:#fff}
+.guide-box strong{font-size:11.5px;font-weight:800;letter-spacing:-.01em;display:block;margin-bottom:8px}
+.steps li{display:flex;gap:8px;align-items:flex-start;margin-bottom:7px}
+.steps li:last-child{margin-bottom:0}
+.steps li span{
+  width:17px;height:17px;border-radius:50%;background:var(--ink);color:var(--lime);flex:none;
+  font-family:"Space Grotesk",sans-serif;font-size:9.5px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px;
+}
+.steps li p{font-size:11px;line-height:1.6;color:var(--slate);letter-spacing:-.01em}
+.steps li p b{color:var(--ink);font-weight:700}
+.file-note{margin-top:10px;font-size:11px;line-height:1.65;color:#B42318;background:#FEF3F2;border:1px solid #F1C9C4;border-radius:10px;padding:9px 10px}
+
+.detail-head{display:flex;align-items:center;gap:10px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.detail-head > div:nth-child(2){flex:1;min-width:0}
+.detail-head strong{display:block;font-size:14px;font-weight:700;letter-spacing:-.02em}
+.detail-head > div:nth-child(2) span{display:block;font-size:11px;color:var(--slate);letter-spacing:-.01em}
+.detail-remain{text-align:right;flex:none}
+.detail-remain b{font-family:"Space Grotesk",sans-serif;font-size:19px;font-weight:700;line-height:1}
+.detail-remain em{font-size:10px;color:var(--slate);margin-left:2px}
+.detail-stamps{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0 4px}
+.detail-stamps .stamp{border-radius:10px}
+.detail-stamps .stamp .n{font-size:11px}
+.detail-stamps .stamp .d{font-size:8.5px}
+.detail-stamps .stamp svg{width:16px;height:16px}
+.detail-stamps .bonus{padding:8px 10px}
+.detail-stamps .bonus .bc b{font-size:10.5px}
+.detail-stamps .bonus .bc em{font-size:9.5px}
+.detail-memo{margin:10px 0 12px;font-size:11px;line-height:1.6;color:var(--slate);letter-spacing:-.01em}
+.detail-actions{display:flex;gap:6px;margin-bottom:10px}
+.detail-actions .btn{flex:1;min-height:42px;font-size:12.5px}
+.detail-history{margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.detail-history h4{font-size:11.5px;font-weight:700;letter-spacing:-.01em;margin-bottom:8px}
+
+.history{display:grid}
+.history li{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.history li:last-child{border-bottom:0}
+.h-dot{width:6px;height:6px;border-radius:50%;background:var(--lime);border:1px solid var(--lime-deep);flex:none}
+.history li.bonus-row .h-dot{background:var(--ink);border-color:var(--ink)}
+.h-main{flex:1;min-width:0}
+.h-main strong{display:block;font-size:12px;font-weight:700;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.h-main span{display:block;font-size:10.5px;color:var(--slate);letter-spacing:-.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.h-badge{font-family:"Space Grotesk",sans-serif;font-size:10px;font-weight:700;color:var(--slate);flex:none;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:3px 6px}
+.history li.bonus-row .h-badge{background:var(--ink);color:var(--lime);border-color:var(--ink)}
+.history-empty{font-size:11.5px;color:var(--slate);padding:4px 0 2px}
+
+.picker-item{
+  display:flex;align-items:center;gap:10px;width:100%;text-align:left;
+  border:1px solid var(--line);border-radius:var(--r-sm);padding:11px;margin-bottom:8px;background:#fff;
+  transition:border-color .2s;
+}
+.picker-item:hover{border-color:var(--ink)}
+.picker-id{flex:1;min-width:0}
+.picker-id strong{display:block;font-size:13.5px;font-weight:700;letter-spacing:-.02em}
+.picker-id em{display:block;font-size:10.5px;color:var(--slate);letter-spacing:-.01em;font-style:normal;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.picker-check{width:22px;height:22px;border-radius:50%;background:var(--lime);color:var(--ink);display:flex;align-items:center;justify-content:center;flex:none}
+.picker-check svg{width:12px;height:12px}
+.dialog-body{font-size:12.5px;line-height:1.7;color:var(--slate);letter-spacing:-.01em;margin-bottom:14px}
+
+.toast{
+  position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translate(-50%,16px);
+  z-index:80;display:flex;align-items:center;gap:10px;max-width:calc(100% - 32px);
+  padding:11px 14px;border-radius:12px;background:rgba(17,18,20,.96);border:1px solid rgba(255,255,255,.14);
+  color:#F2F4F6;font-size:12px;font-weight:600;letter-spacing:-.01em;
+  box-shadow:0 18px 40px -14px rgba(0,0,0,.7);opacity:0;pointer-events:none;
+  transition:opacity .22s ease,transform .22s ease;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+body.staff-mode .toast{max-width:calc(100% - 104px)}
+.toast button{color:var(--lime);font-size:12px;font-weight:800;flex:none}
+
+@media (max-width:360px){
+  .view{padding:18px 14px 8px}
+  .pass{padding:17px 16px 16px}
+  .p-div{margin-left:-16px;margin-right:-16px}
+  .p-num b{font-size:41px}
+  .stamps{gap:6px}
+  .p-name{font-size:24px}
+}
+@media (min-width:521px){
+  .app{margin:22px auto;min-height:calc(100vh - 44px);border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 90px -60px rgba(17,18,20,.5)}
+  .topbar{position:sticky}
+  .sheet{border-radius:20px 20px 0 0}
+  .tabbar{border-radius:0 0 26px 26px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <a class="brand" href="https://pop-ski.github.io/" aria-label="팝스키 홈페이지">
+      <span class="badge dsp">POP<span class="s">SKI</span></span>
+      <span class="brand-kr"><b>팝스키</b><span>26/27 시즌 렌탈권</span></span>
+    </a>
+    <span class="season-pill"><i></i>26/27 SEASON</span>
+  </header>
+
+  <main>
+    <!-- ============ 손님 ============ -->
+    <section class="view" id="customerView" aria-label="내 이용권">
+      <div class="view-head">
+        <div>
+          <p class="eyebrow">MY PASS</p>
+          <h1>내 이용권</h1>
+        </div>
+        <button class="mini-btn" id="demoPickerBtn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h11a3 3 0 0 1 3 3v7"/><path d="m15 14 3 3 3-3"/><path d="M8 17H5a1 1 0 0 1-1-1V7"/></svg>
+          다른 이용권
+        </button>
+      </div>
+      <div id="customerBody"></div>
+    </section>
+
+    <!-- ============ 직원 ============ -->
+    <section class="view hidden" id="staffView" aria-label="직원 모드">
+      <div id="staffLock" class="lock-screen">
+        <span class="lock-orb" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8.2 10.5V7.8a3.8 3.8 0 0 1 7.6 0v2.7"/><path d="M12 14.6v2.6"/></svg>
+        </span>
+        <h2>직원 전용 화면</h2>
+        <p>매장 폰·태블릿에서 이용권 발급과 차감을 관리합니다.<br><span id="lockPinHint">테스트 PIN은 <b>1234</b>입니다</span></p>
+        <button class="btn btn-ink w-full" id="openPinFromLock" type="button">PIN 입력하고 들어가기</button>
+      </div>
+
+      <div id="staffDash" class="hidden">
+        <div class="staff-head">
+          <div class="staff-title"><span class="live-dot"></span><h2>직원 모드</h2></div>
+          <div class="staff-head-actions">
+            <button class="chip-btn" id="settingsBtn" type="button">설정</button>
+            <button class="chip-btn" id="staffLockBtn" type="button">잠금</button>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat"><span>오늘 차감</span><b id="statToday">0</b><em>회</em></div>
+          <div class="stat"><span>등록 고객</span><b id="statCustomers">0</b><em>명</em></div>
+          <div class="stat"><span>남은 횟수</span><b id="statRemain">0</b><em>회</em></div>
+        </div>
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+          <input id="searchInput" type="search" placeholder="이름 · 전화 뒤 4자리 · 이용권 번호" autocomplete="off" aria-label="고객 검색">
+        </div>
+        <div class="undo-banner hidden" id="undoBanner">
+          <span class="undo-dot"></span>
+          <span id="undoText"></span>
+          <button id="undoBtn" type="button">되돌리기</button>
+        </div>
+        <div class="list-head"><span>고객 목록</span><em id="staffCount">0명</em></div>
+        <div id="staffList"></div>
+        <p class="staff-foot">NFC 링크를 복사해 스티커에 구우면, 손님이 태그만 대도 이용권이 열려요.</p>
+      </div>
+    </section>
+  </main>
+
+  <button class="fab" id="fab" type="button" aria-label="새 11회권 발급">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+
+  <nav class="tabbar" aria-label="화면 전환">
+    <button class="tab active" data-view="customer" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.6"/><path d="M3 10h18"/><path d="M7 15h3"/></svg>
+      내 이용권
+    </button>
+    <button class="tab" data-view="staff" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c.6-3.3 3.4-5.2 7-5.2s6.4 1.9 7 5.2"/></svg>
+      직원 모드
+    </button>
+  </nav>
+</div>
+
+<div class="scrim" id="scrim"></div>
+
+<!-- PIN -->
+<section class="sheet" id="sheet-pin" role="dialog" aria-modal="true" aria-labelledby="pinTitle">
+  <div class="sheet-grab"></div>
+  <div class="sheet-head">
+    <div>
+      <h3 class="sheet-title" id="pinTitle">직원 PIN</h3>
+      <p class="sheet-sub" id="pinSub">4자리를 입력하세요.</p>
+    </div>
+    <button class="icon-btn" data-close type="button" aria-label="닫기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="pin-dots" id="pinDots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <p class="pin-error" id="pinError" role="alert"></p>
+  <div class="keypad" id="keypad">
+    <button class="key" data-key="1" type="button">1</button>
+    <button class="key" data-key="2" type="button">2</button>
+    <button class="key" data-key="3" type="button">3</button>
+    <button class="key" data-key="4" type="button">4</button>
+    <button class="key" data-key="5" type="button">5</button>
+    <button class="key" data-key="6" type="button">6</button>
+    <button class="key" data-key="7" type="button">7</button>
+    <button class="key" data-key="8" type="button">8</button>
+    <button class="key" data-key="9" type="button">9</button>
+    <button class="key key-muted" data-key="clear" type="button">초기화</button>
+    <button class="key" data-key="0" type="button">0</button>
+    <button class="key key-muted" data-key="del" type="button" aria-label="지우기">⌫</button>
+  </div>
+  <p class="pin-note">PIN은 직원 모드 설정에서 변경할 수 있어요.</p>
+</section>
+
+<!-- 차감 확인 -->
+<section class="sheet" id="sheet-confirm" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+  <div class="sheet-grab"></div>
+  <div class="sheet-head">
+    <div>
+      <h3 class="sheet-title" id="confirmTitle">1회 차감 확인</h3>
+      <p class="sheet-sub" id="confirmMeta"></p>
+    </div>
+    <button class="icon-btn" data-close type="button" aria-label="닫기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="confirm-hero">
+    <span class="confirm-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M4.5 8.5 12 3l7.5 5.5"/><path d="M4.5 8.5 12 14l7.5-5.5"/></svg>
+    </span>
+    <div>
+      <strong id="confirmName"></strong>
+      <p id="confirmNote">장비 대여로 1회를 차감합니다. 시간이 자동 기록돼요.</p>
+    </div>
+  </div>
+  <div class="remain-flow">
+    <div class="flow-cell"><span>현재</span><b id="confirmFrom">0회</b></div>
+    <span class="flow-arrow" aria-hidden="true">→</span>
+    <div class="flow-cell after"><span>차감 후</span><b id="confirmTo">0회</b></div>
+  </div>
+  <div class="field">
+    <label for="redeemMemo">메모 <span class="opt">(선택)</span></label>
+    <input id="redeemMemo" class="input" maxlength="40" placeholder="예: 주말 오전 · 스키 265" autocomplete="off">
+  </div>
+  <div class="sheet-actions">
+    <button class="btn btn-steel" data-close type="button">취소</button>
+    <button class="btn btn-ink" id="confirmRedeemBtn" type="button">1회 차감</button>
+  </div>
+</section>
+
+<!-- 발급 -->
+<section class="sheet" id="sheet-issue" role="dialog" aria-modal="true" aria-labelledby="issueTitle">
+  <div class="sheet-grab"></div>
+  <div class="sheet-head">
+    <div>
+      <h3 class="sheet-title" id="issueTitle">새 11회권 발급</h3>
+      <p class="sheet-sub">26/27 시즌 10+1 (11회) · 고객 정보를 입력하면 바로 사용할 수 있어요.</p>
+    </div>
+    <button class="icon-btn" data-close type="button" aria-label="닫기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <form id="issueForm" novalidate>
+    <div class="field">
+      <label for="fName">고객명 *</label>
+      <input id="fName" class="input" placeholder="예: 김민준" maxlength="20" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="fPhone">연락처</label>
+      <input id="fPhone" class="input" inputmode="numeric" placeholder="010-0000-0000" maxlength="13" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="fEquip">장비 구성</label>
+      <select id="fEquip" class="input">
+        <option>스키 풀세트</option>
+        <option>스노보드 풀세트</option>
+        <option>스키 + 스노보드</option>
+        <option>스키·보드 + 의류</option>
+        <option>장비 단품</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="fMemo">장비 메모</label>
+      <input id="fMemo" class="input" placeholder="예: 스키 265 · 부츠 26.5" maxlength="40" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="fExp">유효기간 종료일</label>
+      <input id="fExp" class="input" type="date">
+    </div>
+    <p class="form-error" id="issueError" role="alert"></p>
+    <button class="btn btn-ink w-full mt" type="submit">11회권 발급하기</button>
+  </form>
+</section>
+
+<!-- NFC 링크 -->
+<section class="sheet" id="sheet-link" role="dialog" aria-modal="true" aria-labelledby="linkTitle">
+  <div class="sheet-grab"></div>
+  <div class="sheet-head">
+    <div>
+      <h3 class="sheet-title" id="linkTitle">NFC 링크</h3>
+      <p class="sheet-sub" id="linkMeta"></p>
+    </div>
+    <button class="icon-btn" data-close type="button" aria-label="닫기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="field">
+    <label for="linkUrl">이용권 링크 (짧은 주소)</label>
+    <div class="url-box">
+      <textarea id="linkUrl" class="url-text" rows="2" readonly aria-label="이용권 링크"></textarea>
+      <button class="btn btn-ink w-full mt-s" id="copyLinkBtn" type="button">링크 복사</button>
+    </div>
+  </div>
+  <button class="btn btn-steel w-full mt-s" id="shareLinkBtn" type="button">카톡·문자로 보내기</button>
+  <p class="link-lead">이 링크를 NFC 태그에 입력하면, 태깅 시 바로 이 고객의 이용권이 열립니다.</p>
+  <div class="guide-box">
+    <strong>NFC 태그에 굽는 방법</strong>
+    <ol class="steps">
+      <li><span>1</span><p>스마트폰에 <b>NFC Tools</b> 앱을 설치합니다.</p></li>
+      <li><span>2</span><p><b>쓰기(Write)</b> → <b>URL</b> 항목에 위 링크를 붙여넣습니다.</p></li>
+      <li><span>3</span><p>NFC 스티커에 대면 저장 완료. 이제 태깅만으로 이 고객의 이용권이 열립니다.</p></li>
+    </ol>
+  </div>
+  <p class="file-note hidden" id="linkFileNote">지금은 파일로 열려 있어 링크가 <b>file://</b>로 만들어집니다. 실제 매장에서는 <b>https://pop-ski.github.io/pass/</b> 주소로 열어 링크를 만들어 주세요.</p>
+  <p class="sheet-note">아이폰은 화면을 켠 상태에서 상단에 태그를 대면 열립니다. 안드로이드는 NFC가 켜져 있으면 바로 열려요.</p>
+</section>
+
+<!-- 상세 -->
+<section class="sheet" id="sheet-detail" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+  <div class="sheet-grab"></div>
+  <div class="sheet-head">
+    <div>
+      <h3 class="sheet-title" id="detailTitle">이용권 상세</h3>
+      <p class="sheet-sub" id="detailSub"></p>
+    </div>
+    <button class="icon-btn" data-close type="button" aria-label="닫기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div id="detailBody"></div>
+</section>
+
+<!-- 설정 -->
+<section class="sheet" id="sheet-settings" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+  <div class="sheet-grab"></div>
+  <div class="sheet-head">
+    <div>
+      <h3 class="sheet-title" id="settingsTitle">설정</h3>
+      <p class="sheet-sub">직원 모드 PIN과 저장 데이터를 관리합니다.</p>
+    </div>
+    <button class="icon-btn" data-close type="button" aria-label="닫기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <form id="pinForm" novalidate>
+    <div class="field">
+      <label for="curPin">현재 PIN</label>
+      <input id="curPin" class="input" inputmode="numeric" maxlength="4" placeholder="4자리" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="newPin">새 PIN</label>
+      <input id="newPin" class="input" inputmode="numeric" maxlength="4" placeholder="4자리" autocomplete="off">
+    </div>
+    <p class="form-error" id="pinFormError" role="alert"></p>
+    <button class="btn btn-steel w-full mt-s" type="submit">PIN 변경</button>
+  </form>
+  <div class="field" style="margin-top:16px">
+    <label>데이터</label>
+    <button class="btn btn-danger w-full" id="resetDataBtn" type="button">샘플 데이터로 초기화</button>
+    <p class="sheet-note">발급·차감 내역은 이 브라우저(localStorage)에만 저장됩니다. 초기화하면 샘플 고객 3명으로 돌아갑니다.</p>
+  </div>
+  <p class="sheet-note">팝스키 · 26/27 시즌 10+1 (11회) 시즌 렌탈권 · 프로토타입 v1.0</p>
+</section>
+
+<!-- 데모 선택 -->
+<section class="sheet" id="sheet-picker" role="dialog" aria-modal="true" aria-labelledby="pickerTitle">
+  <div class="sheet-grab"></div>
+  <div class="sheet-head">
+    <div>
+      <h3 class="sheet-title" id="pickerTitle">이용권 전환</h3>
+      <p class="sheet-sub">데모용입니다. 손님 화면에서 볼 이용권을 고르세요.</p>
+    </div>
+    <button class="icon-btn" data-close type="button" aria-label="닫기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div id="pickerList" style="margin-top:4px"></div>
+</section>
+
+<!-- 확인 다이얼로그 -->
+<section class="sheet" id="sheet-dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+  <div class="sheet-grab"></div>
+  <div class="sheet-head">
+    <div>
+      <h3 class="sheet-title" id="dialogTitle">확인</h3>
+      <p class="sheet-sub">되돌릴 수 없는 작업입니다.</p>
+    </div>
+    <button class="icon-btn" data-close type="button" aria-label="닫기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <p class="dialog-body" id="dialogBody"></p>
+  <div class="sheet-actions">
+    <button class="btn btn-steel" data-close type="button">취소</button>
+    <button class="btn btn-ink" id="dialogConfirm" type="button">확인</button>
+  </div>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  var CAPACITY = 11;            /* 10회 + 보너스 1회 */
+  var BONUS_INDEX = 10;         /* 11번째 칸 */
+  var BASE_COUNT = 10;          /* 기본 10회 */
+  var STORE_KEY = 'popski_pass_v1';
+  var UNLOCK_KEY = 'popski_staff_v1';
+  var HOME_URL = 'https://pop-ski.github.io/';
+  var WEEK = ['일','월','화','수','목','금','토'];
+  var CHARS = '23456789abcdefghjkmnpqrstuvwxyz';
+
+  var $ = function(sel, root){ return (root || document).querySelector(sel); };
+  var $$ = function(sel, root){ return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+
+  function esc(v){
+    return String(v == null ? '' : v).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+  function uid(){ return Math.random().toString(36).slice(2, 10); }
+  function newPassId(){
+    var s = 'pop';
+    for (var i = 0; i < 6; i++) s += CHARS[Math.floor(Math.random() * CHARS.length)];
+    return s;
+  }
+  function pad(n){ return String(n).padStart(2, '0'); }
+  function fmtStamp(iso){ var d = new Date(iso); return (d.getMonth() + 1) + '.' + pad(d.getDate()); }
+  function fmtFull(iso){
+    var d = new Date(iso);
+    return (d.getMonth() + 1) + '.' + pad(d.getDate()) + ' (' + WEEK[d.getDay()] + ') ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+  }
+  function fmtDate(iso){
+    var d = String(iso).length === 10 ? new Date(iso + 'T12:00:00') : new Date(iso);
+    return d.getFullYear() + '.' + pad(d.getMonth() + 1) + '.' + pad(d.getDate());
+  }
+  function hoursAgo(h){ return new Date(Date.now() - h * 3600 * 1000).toISOString(); }
+  function daysAgo(n, h, m){
+    var d = new Date();
+    d.setDate(d.getDate() - n);
+    d.setHours(h == null ? 10 : h, m == null ? 0 : m, 0, 0);
+    return d.toISOString();
+  }
+  function isSameDay(iso, ref){
+    var d = new Date(iso);
+    return d.getFullYear() === ref.getFullYear() && d.getMonth() === ref.getMonth() && d.getDate() === ref.getDate();
+  }
+  function remaining(p){ return Math.max(0, CAPACITY - p.uses.length); }
+  function isExpired(p){ return new Date(p.expires + 'T23:59:59') < new Date(); }
+  function getPass(id){ return state.passes.filter(function(p){ return p.id === id; })[0] || null; }
+  function vibrate(pattern){ try { if (navigator.vibrate) navigator.vibrate(pattern); } catch(e){} }
+
+  var CHECK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7"/></svg>';
+
+  /* ---------------- state ---------------- */
+  function seedState(){
+    return {
+      version: 1,
+      pin: '1234',
+      nextNo: 1013,
+      lastAction: null,
+      passes: [
+        {
+          id: 'pop26k7q2', no: 'POP-26-1012', name: '김민준', phone: '010-2345-6789',
+          equip: '스키 풀세트', equipNote: '스키 · 부츠 · 헬멧',
+          memo: '스키 265 · 부츠 26.5', season: '26/27 시즌', expires: '2027-03-31',
+          createdAt: daysAgo(26, 11, 0),
+          uses: [
+            { id: uid(), at: daysAgo(14, 13, 30), note: '주말 오후 · 스키 265' },
+            { id: uid(), at: daysAgo(9, 10, 5), note: '평일 오전 · 부츠 교환' },
+            { id: uid(), at: daysAgo(4, 18, 20), note: '주말 야간 · 헬멧 추가' },
+            { id: uid(), at: hoursAgo(2.2), note: '오전 대여 · 스키 265' }
+          ]
+        },
+        {
+          id: 'pop26a4m9', no: 'POP-26-1011', name: '이서연', phone: '010-8877-1204',
+          equip: '스노보드 풀세트', equipNote: '보드 · 부츠 · 바인딩',
+          memo: '데크 148 · 부츠 245', season: '26/27 시즌', expires: '2027-03-31',
+          createdAt: daysAgo(31, 15, 20),
+          uses: [
+            { id: uid(), at: daysAgo(22, 9, 40), note: '주말 오전 · 데크 148' },
+            { id: uid(), at: daysAgo(18, 14, 10), note: '주말 오후 · 부츠 교환' },
+            { id: uid(), at: daysAgo(15, 10, 30), note: '평일 오전 · 데크 148' },
+            { id: uid(), at: daysAgo(12, 16, 5), note: '주말 오후 · 바인딩 조정' },
+            { id: uid(), at: daysAgo(8, 11, 15), note: '평일 오전 · 데크 148' },
+            { id: uid(), at: daysAgo(5, 15, 45), note: '주말 오후 · 부츠 245' },
+            { id: uid(), at: hoursAgo(3.4), note: '오전 대여 · 데크 148' }
+          ]
+        },
+        {
+          id: 'pop26t8c5', no: 'POP-26-1010', name: '박지훈', phone: '010-5512-9083',
+          equip: '스키·보드 + 의류', equipNote: '2인 · 의류 포함',
+          memo: '성인 2인 · 의류 포함', season: '26/27 시즌', expires: '2027-03-31',
+          createdAt: daysAgo(19, 12, 10),
+          uses: [
+            { id: uid(), at: daysAgo(7, 15, 20), note: '주말 오후 · 2인 세트' },
+            { id: uid(), at: daysAgo(3, 9, 40), note: '평일 오전 · 2인 세트' }
+          ]
+        }
+      ]
+    };
+  }
+
+  function normalize(s){
+    s.version = 1;
+    s.pin = /^\d{4}$/.test(s.pin || '') ? s.pin : '1234';
+    s.nextNo = typeof s.nextNo === 'number' && isFinite(s.nextNo) ? s.nextNo : 1013;
+    s.lastAction = s.lastAction && s.lastAction.type === 'redeem' ? s.lastAction : null;
+    s.passes = (Array.isArray(s.passes) ? s.passes : []).filter(function(p){
+      return p && p.id && p.name;
+    }).map(function(p){
+      var merged = Object.assign({ season: '26/27 시즌', expires: '2027-03-31', equip: '스키 풀세트', equipNote: '', memo: '' }, p);
+      merged.uses = (Array.isArray(p.uses) ? p.uses : []).filter(function(u){ return u && u.at; }).slice(0, CAPACITY);
+      return merged;
+    });
+    return s;
+  }
+
+  function loadState(){
+    try {
+      var raw = localStorage.getItem(STORE_KEY);
+      if (raw) {
+        var parsed = JSON.parse(raw);
+        if (parsed && Array.isArray(parsed.passes)) return normalize(parsed);
+      }
+    } catch(e){}
+    return seedState();
+  }
+
+  var state = loadState();
+  var customerId = null;
+  var customerNotFound = false;
+  var demoMode = false;
+  var currentView = 'customer';
+  var isStaffUnlocked = false;
+  try { isStaffUnlocked = sessionStorage.getItem(UNLOCK_KEY) === '1'; } catch(e){}
+
+  var pinIntent = null;
+  var pinTargetId = null;
+  var pinBuffer = '';
+  var confirmPassId = null;
+  var linkPassId = null;
+  var dialogCallback = null;
+  var openSheetName = null;
+  var toastTimer = null;
+
+  function save(){
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); }
+    catch(e){ toast('저장 공간이 부족해요'); }
+  }
+
+  /* ---------------- render ---------------- */
+  function renderAll(){
+    renderCustomer();
+    renderStaff();
+    renderTabs();
+  }
+
+  function renderTabs(){
+    $$('.tab').forEach(function(t){
+      t.classList.toggle('active', t.getAttribute('data-view') === currentView);
+    });
+  }
+
+  function renderCustomer(){
+    var body = $('#customerBody');
+    if (customerNotFound) {
+      body.innerHTML =
+        '<div class="lock-screen" style="padding-top:22px">' +
+          '<span class="lock-orb" style="background:#111214" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.6v.2"/></svg></span>' +
+          '<h2>이용권을 찾을 수 없어요</h2>' +
+          '<p>링크가 만료됐거나 주소가 잘못됐어요.<br>지금 버전은 이 브라우저에 저장된 이용권만 열립니다.<br>매장 직원에게 이용권을 다시 확인해 주세요.</p>' +
+          '<button class="btn btn-line w-full" id="notFoundDemo" type="button">샘플 이용권 보기</button>' +
+        '</div>';
+      return;
+    }
+    var p = customerId ? getPass(customerId) : state.passes[0];
+    if (!p) {
+      body.innerHTML =
+        '<div class="lock-screen">' +
+          '<span class="lock-orb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.6"/><path d="M3 10h18"/></svg></span>' +
+          '<h2>발급된 이용권이 없어요</h2>' +
+          '<p>직원 모드에서 새 11회권을 발급하면<br>이 화면에 바로 표시됩니다.</p>' +
+          '<button class="btn btn-ink w-full" id="emptyGoStaff" type="button">직원 모드로 이동</button>' +
+        '</div>';
+      return;
+    }
+    customerId = p.id;
+    body.innerHTML = passCardHTML(p) + stampCardHTML(p) + lockCardHTML(p) + historyCardHTML(p) +
+      '<p class="footnote"><b>팝스키 · 26/27 시즌 10+1 (11회) 시즌 렌탈권</b><br>' +
+      'NFC 태그 또는 카톡 링크로 언제든 다시 열 수 있어요.<br>' +
+      '010-5900-2026 · 경남 양산시 어실로 436 · <a href="' + HOME_URL + '" target="_blank" rel="noopener">pop-ski.github.io</a></p>';
+  }
+
+  function passCardHTML(p){
+    var rem = remaining(p);
+    var used = p.uses.length;
+    var expired = isExpired(p);
+    var status;
+    if (expired) status = '<span class="pill bad">기간 만료</span>';
+    else if (rem === 0) status = '<span class="pill bad">횟수 소진</span>';
+    else if (rem === 1) status = '<span class="pill bonus">BONUS 회차만 남음</span>';
+    else status = '<span class="pill ok">사용 가능</span>';
+    return '' +
+    '<article class="pass">' +
+      '<div class="p-top">' +
+        '<span class="p-badge dsp">POP<span class="s">SKI</span></span>' +
+        '<span class="p-season">26/27 SEASON</span>' +
+      '</div>' +
+      '<div class="p-kicker"><span class="p-punch">10 + 1</span> 11회 시즌 렌탈권</div>' +
+      '<h2 class="p-name">' + esc(p.name) + '<small> 님</small></h2>' +
+      '<div class="p-meta">' +
+        '<div><span>Pass No.</span><strong class="mono">' + esc(p.no) + '</strong></div>' +
+        '<div><span>Valid</span><strong>26/27 시즌<em>~ ' + fmtDate(p.expires) + '</em></strong></div>' +
+        '<div class="wide"><span>장비 구성</span><strong>' + esc(p.equip) + (p.equipNote ? '<em>' + esc(p.equipNote) + '</em>' : '') + '</strong></div>' +
+      '</div>' +
+      '<div class="p-div"></div>' +
+      '<div class="p-remain">' +
+        '<div class="p-num"><b>' + rem + '</b><span>/ 11회</span></div>' +
+        '<div class="p-copy">남은 이용 횟수<em>사용 ' + used + '회 · 전체 11회</em></div>' +
+        status +
+      '</div>' +
+    '</article>';
+  }
+
+  function bonusCellHTML(p, opts){
+    opts = opts || {};
+    var used = p.uses.length;
+    var isBonusUsed = used >= CAPACITY;
+    if (isBonusUsed) {
+      return '<div class="bonus used">' +
+        '<span class="bn dsp">11</span>' +
+        '<span class="bc"><b>BONUS +1</b><em>' + fmtFull(p.uses[BONUS_INDEX].at) + ' 사용</em></span>' +
+        '<span class="bs">' + CHECK_SVG + ' 사용 완료</span>' +
+      '</div>';
+    }
+    var unlocked = used >= BASE_COUNT;
+    return '<div class="bonus">' +
+      '<span class="bn dsp">11</span>' +
+      '<span class="bc"><b>BONUS +1</b><em>' + (unlocked ? '지금 바로 사용할 수 있어요' : '10회를 채우면 마지막 한 번 더') + '</em></span>' +
+      '<span class="bs">' + (unlocked ? '사용 가능' : '+1') + '</span>' +
+    '</div>';
+  }
+
+  function stampCellsHTML(p, opts){
+    opts = opts || {};
+    var used = p.uses.length;
+    var cells = '';
+    for (var i = 0; i < BASE_COUNT; i++) {
+      if (i < used) {
+        var u = p.uses[i];
+        var isNew = state.lastAction && state.lastAction.passId === p.id && state.lastAction.useId === u.id;
+        cells += '<div class="stamp used' + (isNew ? ' is-new' : '') + '">' + CHECK_SVG + '<span class="d">' + fmtStamp(u.at) + '</span></div>';
+      } else if (i === used) {
+        cells += '<div class="stamp next"><span class="n">' + (i + 1) + '</span></div>';
+      } else {
+        cells += '<div class="stamp"><span class="n">' + (i + 1) + '</span></div>';
+      }
+    }
+    return cells + bonusCellHTML(p, opts);
+  }
+
+  function stampCardHTML(p){
+    var used = p.uses.length;
+    return '' +
+    '<section class="card stamp-card">' +
+      '<div class="card-head">' +
+        '<div>' +
+          '<h3>11회 스탬프<span class="bonus-chip dsp">BONUS +1</span></h3>' +
+          '<p>대여할 때마다 한 칸씩 채워져요 · 10회 + 보너스 1회</p>' +
+        '</div>' +
+        '<div class="card-total"><b>' + used + '</b>/11</div>' +
+      '</div>' +
+      '<div class="stamps">' + stampCellsHTML(p) + '</div>' +
+    '</section>';
+  }
+
+  function lockCardHTML(p){
+    var disabled = remaining(p) <= 0 || isExpired(p);
+    return '' +
+    '<div class="lock-card">' +
+      '<div class="lock-line">' +
+        '<span class="lock-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8.2 10.5V7.8a3.8 3.8 0 0 1 7.6 0v2.7"/></svg></span>' +
+        '<div class="lock-copy"><strong>차감은 직원 확인 후</strong><p>손님 화면에서는 횟수가 바뀌지 않아요. 매장 직원이 PIN을 입력하면 1회 차감됩니다.</p></div>' +
+      '</div>' +
+      '<button class="btn btn-ink w-full mt-s" id="customerRedeemBtn" type="button"' + (disabled ? ' disabled' : '') + '>직원 PIN 입력하고 1회 차감</button>' +
+    '</div>';
+  }
+
+  function historyRowsHTML(p, limit){
+    var all = p.uses.map(function(u, i){ return { u: u, i: i }; }).reverse();
+    if (limit) all = all.slice(0, limit);
+    return all.map(function(o){
+      var isBonus = o.i === BONUS_INDEX;
+      return '<li class="' + (isBonus ? 'bonus-row' : '') + '">' +
+        '<span class="h-dot"></span>' +
+        '<div class="h-main"><strong>' + fmtFull(o.u.at) + '</strong><span>' + esc(o.u.note || '장비 대여') + '</span></div>' +
+        '<span class="h-badge">' + (isBonus ? 'BONUS -1' : '-1회') + '</span>' +
+      '</li>';
+    }).join('');
+  }
+
+  function historyCardHTML(p){
+    var count = Math.min(5, p.uses.length);
+    var rows = historyRowsHTML(p, 5);
+    return '' +
+    '<section class="card history-card">' +
+      '<div class="card-head"><div><h3>최근 대여 이력</h3><p>최근 ' + count + '건</p></div></div>' +
+      (rows ? '<ul class="history">' + rows + '</ul>' : '<p class="history-empty">아직 대여 이력이 없어요.</p>') +
+    '</section>';
+  }
+
+  function renderStaff(){
+    $('#staffLock').classList.toggle('hidden', isStaffUnlocked);
+    $('#staffDash').classList.toggle('hidden', !isStaffUnlocked);
+    $('#fab').classList.toggle('show', isStaffUnlocked && currentView === 'staff');
+    $('#lockPinHint').innerHTML = state.pin === '1234'
+      ? '테스트 PIN은 <b>1234</b>입니다'
+      : 'PIN은 매장에서 설정한 4자리입니다';
+    if (isStaffUnlocked) {
+      renderStats();
+      renderStaffList();
+      renderUndo();
+    }
+  }
+
+  function renderStats(){
+    var today = new Date();
+    var todayCount = 0;
+    var remainSum = 0;
+    state.passes.forEach(function(p){
+      p.uses.forEach(function(u){ if (isSameDay(u.at, today)) todayCount++; });
+      remainSum += remaining(p);
+    });
+    $('#statToday').textContent = todayCount;
+    $('#statCustomers').textContent = state.passes.length;
+    $('#statRemain').textContent = remainSum;
+  }
+
+  function filteredPasses(){
+    var q = ($('#searchInput').value || '').trim();
+    if (!q) return state.passes.slice();
+    var digits = q.replace(/\D/g, '');
+    var lower = q.toLowerCase();
+    return state.passes.filter(function(p){
+      if (p.name.indexOf(q) !== -1) return true;
+      if (p.no.toLowerCase().indexOf(lower) !== -1) return true;
+      if (digits && p.phone.replace(/\D/g, '').indexOf(digits) !== -1) return true;
+      return false;
+    });
+  }
+
+  function renderStaffList(){
+    var list = filteredPasses();
+    $('#staffCount').textContent = list.length + '명';
+    if (!list.length) {
+      var q = ($('#searchInput').value || '').trim();
+      $('#staffList').innerHTML = '<div class="empty-list">' + (q ? '‘' + esc(q) + '’ 검색 결과가 없어요.<br>이름 · 전화번호 뒤 4자리 · 이용권 번호로 다시 찾아보세요.' : '아직 발급된 이용권이 없어요.<br>오른쪽 아래 + 버튼으로 새 11회권을 발급하세요.') + '</div>';
+      return;
+    }
+    $('#staffList').innerHTML = list.map(custCardHTML).join('');
+  }
+
+  function custCardHTML(p){
+    var rem = remaining(p);
+    var expired = isExpired(p);
+    var chip = expired
+      ? '<span class="chip out"><b>만료</b></span>'
+      : '<span class="chip' + (rem <= 2 ? ' warn' : '') + '"><b>' + rem + '</b><em>/11</em></span>';
+    var dots = '';
+    for (var i = 0; i < CAPACITY; i++) {
+      var cls = i < rem ? 'on' : '';
+      if (i === BONUS_INDEX && rem <= 1 && rem > 0) cls = 'bonus';
+      dots += '<i class="' + cls + '"></i>';
+    }
+    return '' +
+    '<article class="cust-card" data-id="' + esc(p.id) + '">' +
+      '<div class="cust-top">' +
+        '<span class="avatar">' + esc(Array.from(p.name)[0] || '?') + '</span>' +
+        '<div class="cust-id"><strong>' + esc(p.name) + '</strong><span>' + esc(p.phone || '연락처 없음') + ' · ' + esc(p.equip) + '</span></div>' +
+        chip +
+      '</div>' +
+      '<div class="dots" aria-hidden="true">' + dots + '</div>' +
+      '<div class="cust-act">' +
+        '<button class="btn btn-ink btn-sm" data-act="redeem" type="button"' + (rem <= 0 || expired ? ' disabled' : '') + '>1회 차감</button>' +
+        '<button class="btn btn-steel btn-sm" data-act="link" type="button">NFC 링크</button>' +
+        '<button class="btn btn-line btn-sm" data-act="detail" type="button">이력</button>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function renderUndo(){
+    var banner = $('#undoBanner');
+    var a = state.lastAction;
+    if (a && a.type === 'redeem') {
+      var p = getPass(a.passId);
+      if (p) {
+        $('#undoText').innerHTML = '<b>' + esc(p.name) + '</b> 님 1회 차감 · ' + fmtFull(a.at);
+        banner.classList.remove('hidden');
+        return;
+      }
+    }
+    banner.classList.add('hidden');
+  }
+
+  /* ---------------- navigation ---------------- */
+  function setView(view){
+    currentView = view;
+    $('#customerView').classList.toggle('hidden', view !== 'customer');
+    $('#staffView').classList.toggle('hidden', view !== 'staff');
+    $('#fab').classList.toggle('show', isStaffUnlocked && view === 'staff');
+    document.body.classList.toggle('staff-mode', view === 'staff');
+    renderTabs();
+    try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch(e){ window.scrollTo(0, 0); }
+  }
+
+  /* ---------------- sheets / toast ---------------- */
+  function openSheet(name){
+    if (openSheetName) {
+      var prev = document.getElementById(openSheetName);
+      if (prev) prev.classList.remove('open');
+    }
+    var el = document.getElementById(name);
+    if (!el) return;
+    el.classList.add('open');
+    $('#scrim').classList.add('show');
+    document.body.classList.add('sheet-open');
+    openSheetName = name;
+    var focusEl = el.querySelector('input:not([readonly]), select, textarea:not([readonly])');
+    if (focusEl && name !== 'sheet-pin') {
+      setTimeout(function(){ try { focusEl.focus({ preventScroll: true }); } catch(e){} }, 330);
+    }
+  }
+
+  function closeSheets(){
+    $$('.sheet.open').forEach(function(s){ s.classList.remove('open'); });
+    $('#scrim').classList.remove('show');
+    document.body.classList.remove('sheet-open');
+    openSheetName = null;
+    pinBuffer = '';
+    renderPinDots();
+    pinIntent = null;
+    pinTargetId = null;
+  }
+
+  function toast(msg, action){
+    var el = $('#toast');
+    el.innerHTML = '<span>' + msg + '</span>' + (action === 'undo' ? '<button id="toastUndo" type="button">되돌리기</button>' : '');
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ el.classList.remove('show'); }, 4200);
+  }
+
+  /* ---------------- pin ---------------- */
+  function renderPinDots(){
+    $$('#pinDots i').forEach(function(d, i){
+      d.classList.toggle('on', i < pinBuffer.length);
+    });
+  }
+
+  function openPin(intent, targetId){
+    pinIntent = intent;
+    pinTargetId = targetId || null;
+    pinBuffer = '';
+    renderPinDots();
+    $('#pinError').classList.remove('show');
+    $('#pinError').textContent = '';
+    $('#pinSub').textContent = intent === 'redeem'
+      ? '이용권을 차감하려면 직원 PIN이 필요해요.'
+      : '매장 관리 화면에 들어가려면 PIN을 입력하세요.';
+    openSheet('sheet-pin');
+  }
+
+  function handlePinKey(k){
+    if (k === 'del') pinBuffer = pinBuffer.slice(0, -1);
+    else if (k === 'clear') pinBuffer = '';
+    else if (/^\d$/.test(k) && pinBuffer.length < 4) pinBuffer += k;
+    renderPinDots();
+    if (pinBuffer.length === 4) setTimeout(checkPin, 150);
+  }
+
+  function checkPin(){
+    if (pinBuffer.length !== 4) return;
+    if (pinBuffer === state.pin) {
+      isStaffUnlocked = true;
+      try { sessionStorage.setItem(UNLOCK_KEY, '1'); } catch(e){}
+      var intent = pinIntent;
+      var target = pinTargetId;
+      closeSheets();
+      renderStaff();
+      if (intent === 'redeem' && target) {
+        setTimeout(function(){ openConfirm(target); }, 170);
+      } else {
+        setView('staff');
+        toast('직원 모드로 들어왔어요');
+      }
+    } else {
+      $('#pinError').textContent = 'PIN이 맞지 않아요. 다시 입력해 주세요.';
+      $('#pinError').classList.add('show');
+      $('#pinDots').classList.add('shake');
+      vibrate([20, 60, 20]);
+      setTimeout(function(){
+        pinBuffer = '';
+        renderPinDots();
+        $('#pinDots').classList.remove('shake');
+      }, 380);
+    }
+  }
+
+  /* ---------------- redeem / undo ---------------- */
+  function requestRedeem(id, opts){
+    opts = opts || {};
+    var p = getPass(id);
+    if (!p) return;
+    if (isExpired(p)) { toast('유효기간이 지난 이용권이에요'); return; }
+    if (remaining(p) <= 0) { toast('남은 횟수가 없어요'); return; }
+    if (opts.requireAuth) {
+      openPin('redeem', id);
+      return;
+    }
+    openConfirm(id);
+  }
+
+  function openConfirm(id){
+    var p = getPass(id);
+    if (!p) return;
+    confirmPassId = id;
+    var rem = remaining(p);
+    $('#confirmMeta').textContent = p.no + ' · ' + p.equip;
+    $('#confirmName').textContent = p.name + ' 님';
+    $('#confirmFrom').textContent = rem + '회';
+    $('#confirmTo').textContent = Math.max(0, rem - 1) + '회';
+    $('#confirmNote').textContent = (rem === 1)
+      ? '마지막 보너스 1회를 차감합니다. 차감 후 이용권이 소진돼요.'
+      : '장비 대여로 1회를 차감합니다. 시간이 자동 기록돼요.';
+    $('#redeemMemo').value = '';
+    $('#confirmRedeemBtn').disabled = rem <= 0;
+    openSheet('sheet-confirm');
+  }
+
+  function doRedeem(id, note){
+    var p = getPass(id);
+    if (!p) return;
+    if (remaining(p) <= 0) { toast('남은 횟수가 없어요'); return; }
+    var use = { id: uid(), at: new Date().toISOString(), note: (note || '').trim() };
+    p.uses.push(use);
+    state.lastAction = { type: 'redeem', passId: p.id, useId: use.id, at: use.at };
+    save();
+    closeSheets();
+    renderAll();
+    setView(currentView);
+    toast('1회 차감했어요 · ' + remaining(p) + '회 남음', 'undo');
+    vibrate(25);
+  }
+
+  function undoLast(){
+    var a = state.lastAction;
+    if (!a || a.type !== 'redeem') return;
+    var p = getPass(a.passId);
+    if (!p) return;
+    var idx = -1;
+    for (var i = 0; i < p.uses.length; i++) if (p.uses[i].id === a.useId) { idx = i; break; }
+    if (idx >= 0) p.uses.splice(idx, 1);
+    state.lastAction = null;
+    save();
+    closeSheets();
+    renderAll();
+    toast('차감을 되돌렸어요 · ' + remaining(p) + '회로 복구');
+    vibrate([10, 40, 10]);
+  }
+
+  /* ---------------- issue ---------------- */
+  function formatPhone(v){
+    var d = v.replace(/\D/g, '').slice(0, 11);
+    if (d.length < 4) return d;
+    if (d.length < 8) return d.slice(0, 3) + '-' + d.slice(3);
+    return d.slice(0, 3) + '-' + d.slice(3, 7) + '-' + d.slice(7);
+  }
+
+  function issuePass(){
+    var name = $('#fName').value.trim();
+    var phone = $('#fPhone').value.trim();
+    var equip = $('#fEquip').value;
+    var memo = $('#fMemo').value.trim();
+    var exp = $('#fExp').value;
+    var err = $('#issueError');
+    err.classList.remove('show');
+
+    if (!name) { err.textContent = '고객명을 입력해 주세요.'; err.classList.add('show'); $('#fName').focus(); return; }
+    if (phone && phone.replace(/\D/g, '').length < 9) {
+      err.textContent = '연락처를 확인해 주세요. (예: 010-0000-0000)'; err.classList.add('show'); $('#fPhone').focus(); return;
+    }
+    if (!exp) { err.textContent = '유효기간 종료일을 선택해 주세요.'; err.classList.add('show'); $('#fExp').focus(); return; }
+
+    var notes = {
+      '스키 풀세트': '스키 · 부츠 · 헬멧',
+      '스노보드 풀세트': '보드 · 부츠 · 바인딩',
+      '스키 + 스노보드': '2인 · 헬멧 포함',
+      '스키·보드 + 의류': '장비 + 스키복·보드복',
+      '장비 단품': '스키 또는 보드 1종'
+    };
+    var p = {
+      id: newPassId(),
+      no: 'POP-26-' + String(state.nextNo).padStart(4, '0'),
+      name: name, phone: phone, equip: equip, equipNote: notes[equip] || '',
+      memo: memo, season: '26/27 시즌', expires: exp,
+      createdAt: new Date().toISOString(), uses: []
+    };
+    state.nextNo += 1;
+    state.passes.unshift(p);
+    save();
+
+    var form = $('#issueForm');
+    form.reset();
+    $('#fExp').value = '2027-03-31';
+    closeSheets();
+    renderAll();
+    toast(name + ' 님 11회권을 발급했어요');
+    vibrate(20);
+    setTimeout(function(){ openLink(p.id); }, 450);
+  }
+
+  /* ---------------- link ---------------- */
+  function buildPassUrl(id){
+    var base = location.href.split('#')[0].split('?')[0];
+    return base + '?id=' + encodeURIComponent(id);
+  }
+
+  function openLink(id){
+    var p = getPass(id);
+    if (!p) return;
+    linkPassId = id;
+    $('#linkTitle').textContent = p.name + ' 님 NFC 링크';
+    $('#linkMeta').textContent = p.no + ' · ' + p.equip + ' · ' + remaining(p) + '회 남음';
+    $('#linkUrl').value = buildPassUrl(p.id);
+    $('#copyLinkBtn').textContent = '링크 복사';
+    $('#linkFileNote').classList.toggle('hidden', location.protocol !== 'file:');
+    openSheet('sheet-link');
+    setTimeout(function(){
+      var ta = $('#linkUrl');
+      ta.style.height = 'auto';
+      ta.style.height = Math.max(38, ta.scrollHeight) + 'px';
+    }, 380);
+  }
+
+  function copyText(text){
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).then(function(){ return true; }).catch(function(){ return legacyCopy(text); });
+    }
+    return Promise.resolve(legacyCopy(text));
+  }
+
+  function legacyCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch(e){ return false; }
+  }
+
+  function copyLink(){
+    var url = $('#linkUrl').value;
+    copyText(url).then(function(ok){
+      if (ok) {
+        $('#copyLinkBtn').textContent = '복사됨 ✓';
+        setTimeout(function(){ $('#copyLinkBtn').textContent = '링크 복사'; }, 1600);
+        toast('링크를 복사했어요');
+      } else {
+        toast('복사가 안 됐어요. 링크를 길게 눌러 복사해 주세요.');
+      }
+    });
+  }
+
+  function shareLink(){
+    var p = getPass(linkPassId);
+    if (!p) return;
+    var url = buildPassUrl(p.id);
+    if (navigator.share) {
+      navigator.share({ title: '팝스키 11회 시즌 렌탈권', text: p.name + ' 님 이용권', url: url }).catch(function(){});
+      return;
+    }
+    copyText(url).then(function(ok){
+      toast(ok ? '링크를 복사했어요. 카톡에 붙여넣으세요.' : '공유를 지원하지 않는 브라우저예요.');
+    });
+  }
+
+  /* ---------------- detail ---------------- */
+  function openDetail(id){
+    var p = getPass(id);
+    if (!p) return;
+    var rem = remaining(p);
+    var rows = historyRowsHTML(p, 0);
+    var canUndo = state.lastAction && state.lastAction.passId === p.id;
+
+    $('#detailSub').textContent = p.no + ' · ' + p.season;
+    $('#detailBody').innerHTML =
+      '<div class="detail-head">' +
+        '<span class="avatar">' + esc(Array.from(p.name)[0] || '?') + '</span>' +
+        '<div><strong>' + esc(p.name) + '</strong><span>' + esc(p.phone || '연락처 없음') + ' · ' + esc(p.equip) + '</span></div>' +
+        '<div class="detail-remain"><b>' + rem + '</b><em>회 남음</em></div>' +
+      '</div>' +
+      '<div class="detail-stamps">' + stampCellsHTML(p) + '</div>' +
+      '<p class="detail-memo">' + esc(p.memo || '메모 없음') + ' · 유효기간 ' + fmtDate(p.expires) + '까지</p>' +
+      '<div class="detail-actions">' +
+        '<button class="btn btn-ink" data-detail-redeem="' + esc(p.id) + '" type="button"' + (rem <= 0 || isExpired(p) ? ' disabled' : '') + '>1회 차감</button>' +
+        '<button class="btn btn-steel" data-detail-link="' + esc(p.id) + '" type="button">NFC 링크</button>' +
+      '</div>' +
+      (canUndo ? '<button class="btn btn-line w-full" data-detail-undo="1" type="button">직전 차감 되돌리기</button>' : '') +
+      '<div class="detail-history"><h4>대여 이력 ' + p.uses.length + '건</h4><ul class="history">' + (rows || '<li><div class="h-main"><span>아직 대여 이력이 없어요.</span></div></li>') + '</ul></div>';
+    openSheet('sheet-detail');
+  }
+
+  /* ---------------- picker / dialog / settings ---------------- */
+  function openPicker(){
+    var html = state.passes.map(function(p){
+      var selected = p.id === customerId;
+      return '<button class="picker-item" data-pick="' + esc(p.id) + '" type="button">' +
+        '<span class="avatar lite">' + esc(Array.from(p.name)[0] || '?') + '</span>' +
+        '<span class="picker-id"><strong>' + esc(p.name) + '</strong><em>' + esc(p.no) + ' · ' + esc(p.equip) + ' · ' + remaining(p) + '회 남음</em></span>' +
+        (selected ? '<span class="picker-check">' + CHECK_SVG + '</span>' : '') +
+      '</button>';
+    }).join('');
+    $('#pickerList').innerHTML = html || '<p class="sheet-note">발급된 이용권이 없어요.</p>';
+    openSheet('sheet-picker');
+  }
+
+  function syncUrl(id){
+    try {
+      var u = new URL(location.href);
+      u.searchParams.set('id', id);
+      history.replaceState(null, '', u.toString());
+    } catch(e){}
+  }
+
+  function clearUrl(){
+    try { history.replaceState(null, '', location.href.split('#')[0].split('?')[0]); } catch(e){}
+  }
+
+  function openDialog(opts){
+    $('#dialogTitle').textContent = opts.title || '확인';
+    $('#dialogBody').textContent = opts.body || '';
+    $('#dialogConfirm').textContent = opts.confirm || '확인';
+    $('#dialogConfirm').className = 'btn ' + (opts.danger ? 'btn-danger' : 'btn-ink');
+    dialogCallback = opts.onConfirm || null;
+    openSheet('sheet-dialog');
+  }
+
+  /* ---------------- events ---------------- */
+  function bindEvents(){
+    $$('.tab').forEach(function(t){
+      t.addEventListener('click', function(){
+        var view = t.getAttribute('data-view');
+        setView(view);
+        if (view === 'staff' && !isStaffUnlocked) openPin('staff');
+      });
+    });
+
+    $('#demoPickerBtn').addEventListener('click', openPicker);
+    $('#pickerList').addEventListener('click', function(e){
+      var item = e.target.closest('[data-pick]');
+      if (!item) return;
+      customerId = item.getAttribute('data-pick');
+      customerNotFound = false;
+      closeSheets();
+      setView('customer');
+      renderCustomer();
+    });
+
+    $('#customerBody').addEventListener('click', function(e){
+      if (e.target.closest('#customerRedeemBtn')) {
+        var p = customerId ? getPass(customerId) : state.passes[0];
+        if (p) requestRedeem(p.id, { requireAuth: true });
+        return;
+      }
+      if (e.target.closest('#notFoundDemo')) {
+        customerNotFound = false;
+        demoMode = true;
+        customerId = state.passes[0] ? state.passes[0].id : null;
+        clearUrl();
+        $('#demoPickerBtn').classList.remove('hidden');
+        renderCustomer();
+        return;
+      }
+      if (e.target.closest('#emptyGoStaff')) {
+        setView('staff');
+        if (!isStaffUnlocked) openPin('staff');
+      }
+    });
+
+    $('#openPinFromLock').addEventListener('click', function(){ openPin('staff'); });
+    $('#staffLockBtn').addEventListener('click', function(){
+      isStaffUnlocked = false;
+      try { sessionStorage.removeItem(UNLOCK_KEY); } catch(e){}
+      renderStaff();
+      toast('직원 모드를 잠갔어요');
+    });
+    $('#settingsBtn').addEventListener('click', function(){ openSheet('sheet-settings'); });
+    $('#fab').addEventListener('click', function(){
+      $('#issueError').classList.remove('show');
+      openSheet('sheet-issue');
+    });
+
+    $('#searchInput').addEventListener('input', renderStaffList);
+
+    $('#staffList').addEventListener('click', function(e){
+      var card = e.target.closest('.cust-card');
+      if (!card) return;
+      var id = card.getAttribute('data-id');
+      var btn = e.target.closest('[data-act]');
+      if (!btn) { openDetail(id); return; }
+      var act = btn.getAttribute('data-act');
+      if (act === 'redeem') requestRedeem(id);
+      else if (act === 'link') openLink(id);
+      else if (act === 'detail') openDetail(id);
+    });
+
+    $('#undoBtn').addEventListener('click', undoLast);
+
+    $('#keypad').addEventListener('click', function(e){
+      var key = e.target.closest('[data-key]');
+      if (key) handlePinKey(key.getAttribute('data-key'));
+    });
+
+    document.addEventListener('keydown', function(e){
+      if (openSheetName === 'sheet-pin') {
+        if (/^\d$/.test(e.key)) { e.preventDefault(); handlePinKey(e.key); }
+        else if (e.key === 'Backspace') { e.preventDefault(); handlePinKey('del'); }
+        else if (e.key === 'Escape') { closeSheets(); }
+        return;
+      }
+      if (e.key === 'Escape' && openSheetName) closeSheets();
+    });
+
+    $('#confirmRedeemBtn').addEventListener('click', function(){
+      doRedeem(confirmPassId, $('#redeemMemo').value);
+    });
+
+    $('#issueForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      issuePass();
+    });
+    $('#fPhone').addEventListener('input', function(e){
+      var pos = e.target.selectionStart;
+      var before = e.target.value.length;
+      e.target.value = formatPhone(e.target.value);
+      var after = e.target.value.length;
+      if (pos != null) {
+        try { e.target.setSelectionRange(pos + (after - before), pos + (after - before)); } catch(err){}
+      }
+    });
+
+    $('#copyLinkBtn').addEventListener('click', copyLink);
+    $('#shareLinkBtn').addEventListener('click', shareLink);
+
+    $('#detailBody').addEventListener('click', function(e){
+      var r = e.target.closest('[data-detail-redeem]');
+      if (r) { openConfirm(r.getAttribute('data-detail-redeem')); return; }
+      var l = e.target.closest('[data-detail-link]');
+      if (l) { openLink(l.getAttribute('data-detail-link')); return; }
+      if (e.target.closest('[data-detail-undo]')) undoLast();
+    });
+
+    $('#pinForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      var cur = $('#curPin').value.trim();
+      var next = $('#newPin').value.trim();
+      var err = $('#pinFormError');
+      err.classList.remove('show');
+      if (cur !== state.pin) { err.textContent = '현재 PIN이 맞지 않아요.'; err.classList.add('show'); return; }
+      if (!/^\d{4}$/.test(next)) { err.textContent = '새 PIN은 숫자 4자리로 입력해 주세요.'; err.classList.add('show'); return; }
+      state.pin = next;
+      save();
+      $('#pinForm').reset();
+      toast('PIN을 변경했어요');
+    });
+
+    $('#resetDataBtn').addEventListener('click', function(){
+      openDialog({
+        title: '데이터를 초기화할까요?',
+        body: '이 브라우저에 저장된 발급·차감 내역이 모두 지워지고, 샘플 고객 3명으로 돌아갑니다.',
+        confirm: '초기화',
+        danger: true,
+        onConfirm: function(){
+          var keepPin = state.pin;
+          try { localStorage.removeItem(STORE_KEY); } catch(e){}
+          state = seedState();
+          state.pin = keepPin;
+          save();
+          customerId = state.passes[0].id;
+          customerNotFound = false;
+          clearUrl();
+          demoMode = true;
+          $('#demoPickerBtn').classList.remove('hidden');
+          closeSheets();
+          renderAll();
+          toast('샘플 데이터로 초기화했어요');
+        }
+      });
+    });
+
+    $('#dialogConfirm').addEventListener('click', function(){
+      var cb = dialogCallback;
+      dialogCallback = null;
+      closeSheets();
+      if (cb) cb();
+    });
+
+    $('#scrim').addEventListener('click', closeSheets);
+    $$('[data-close]').forEach(function(b){ b.addEventListener('click', closeSheets); });
+
+    $('#toast').addEventListener('click', function(e){
+      if (e.target.closest('#toastUndo')) {
+        undoLast();
+        $('#toast').classList.remove('show');
+      }
+    });
+
+    window.addEventListener('popstate', function(){
+      var id = new URLSearchParams(location.search).get('id');
+      if (id) {
+        demoMode = false;
+        if (getPass(id)) { customerId = id; customerNotFound = false; }
+        else { customerId = null; customerNotFound = true; }
+      } else {
+        demoMode = true;
+        if (state.passes[0]) { customerId = state.passes[0].id; customerNotFound = false; }
+      }
+      $('#demoPickerBtn').classList.toggle('hidden', !demoMode);
+      renderCustomer();
+    });
+  }
+
+  function init(){
+    var urlId = new URLSearchParams(location.search).get('id');
+    if (urlId) {
+      demoMode = false;
+      customerId = urlId;
+      customerNotFound = !getPass(urlId);
+    } else {
+      demoMode = true;
+      if (state.passes[0]) customerId = state.passes[0].id;
+    }
+    $('#demoPickerBtn').classList.toggle('hidden', !demoMode);
+    $('#fExp').value = '2027-03-31';
+    try { if (!localStorage.getItem(STORE_KEY)) save(); } catch(e){}
+    bindEvents();
+    renderAll();
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>
