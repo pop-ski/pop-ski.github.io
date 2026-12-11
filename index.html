@@ -395,11 +395,12 @@ textarea.input::placeholder{color:var(--slate-2)}
 .ft-bot .mono{font-size:11px;letter-spacing:.16em}
 
 /* ============ mobile bar ============ */
-.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:9px 12px calc(9px + env(safe-area-inset-bottom));gap:8px}
-.mbar a{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:7px;height:48px;border-radius:12px;font-size:14px;font-weight:700;letter-spacing:-.01em}
-.mbar .mb-call{border:1px solid var(--line-2);color:var(--ink);flex:0 0 54px}
-.mbar .mb-talk{border:1px solid var(--line-2);color:var(--ink)}
-.mbar .mb-quote{background:var(--lime);color:var(--ink);flex:1.2}
+.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:9px 10px calc(9px + env(safe-area-inset-bottom));gap:6px}
+.mbar a{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:46px;border-radius:11px;font-size:13px;font-weight:700;letter-spacing:-.02em;white-space:nowrap;padding:0 6px}
+.mbar .mb-call{border:1px solid var(--line-2);color:var(--ink);flex:0 0 46px;padding:0}
+.mbar .mb-book{background:var(--ink);color:#fff}
+.mbar .mb-talk{border:1px solid var(--line-2);color:var(--ink);background:#fff}
+.mbar .mb-quote{background:var(--lime);color:var(--ink)}
 .mbar svg{width:16px;height:16px}
 
 /* ============ toast ============ */
@@ -1028,8 +1029,9 @@ textarea.input::placeholder{color:var(--slate-2)}
   <a class="mb-call" href="tel:01059002026" aria-label="전화 걸기">
     <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5 8 6.8 6.3 8.4c.8 2 2.4 3.6 4.4 4.4l1.6-1.7 3.3 1.5v2.5c0 .9-.8 1.6-1.7 1.5C8.6 16.1 4.1 11.6 3.3 5.9 3.2 5 3.9 4.3 4.7 4.3h1.8Z"/></svg>
   </a>
-  <a class="mb-talk" href="https://talk.naver.com/WVNC1A4" target="_blank" rel="noopener">톡톡 문의</a>
-  <a class="mb-quote" href="#quote">견적 내기</a>
+  <a class="mb-book" href="https://m.place.naver.com/place/3773770475/ticket?entry=ple" target="_blank" rel="noopener">예약</a>
+  <a class="mb-quote" href="#quote">견적</a>
+  <a class="mb-talk" href="https://talk.naver.com/WVNC1A4" target="_blank" rel="noopener">문의</a>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
