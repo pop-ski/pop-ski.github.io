@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>팝스키 | 양산 에덴밸리 스키·보드 렌탈 · POP SKI</title>
-<meta name="description" content="양산 에덴밸리 인근 스키·보드 렌탈샵 팝스키. 신품 버튼 스텝온 렌탈, 스키·스노보드 장비와 스키복·보드복 대여, 강습과 리프트권 할인까지 견적 내고 톡톡으로 문의하세요.">
+<meta name="description" content="양산 에덴밸리 인근 스키·보드 렌탈샵 팝스키. 신품 버튼 스텝온 렌탈, 스키·스노보드 장비와 스키복·보드복 대여, 26/27 시즌 리프트권 패키지 요금표와 견적 계산기. 예상 금액을 확인하고 톡톡으로 문의하세요.">
 <meta name="theme-color" content="#111214">
 <meta property="og:type" content="website">
 <meta property="og:title" content="팝스키 | 양산 에덴밸리 스키·보드 렌탈">
-<meta property="og:description" content="겨울을 즐기는 준비, 팝스키. 신품 버튼 스텝온 렌탈과 장비·의류 대여, 강습·리프트권 할인.">
+<meta property="og:description" content="겨울을 즐기는 준비, 팝스키. 신품 버튼 스텝온 렌탈과 장비·의류 대여, 강습·리프트권 패키지. 26/27 시즌 요금표와 견적 계산기.">
 <meta property="og:image" content="https://pop-ski.github.io/assets/store_hero.jpg">
 <meta property="og:locale" content="ko_KR">
 <link rel="stylesheet" href="assets/spacegrotesk.css">
@@ -18,7 +18,7 @@
   "@context": "https://schema.org",
   "@type": "SportingGoodsStore",
   "name": "팝스키 (POP SKI)",
-  "description": "양산 에덴밸리 인근 스키·보드 렌탈샵. 신품 버튼 스텝온 렌탈, 장비·의류 대여, 강습·리프트권 할인 상담.",
+  "description": "양산 에덴밸리 인근 스키·보드 렌탈샵. 신품 버튼 스텝온 렌탈, 장비·의류 대여, 강습·리프트권 패키지 상담. 26/27 시즌 요금표와 견적 계산기.",
   "telephone": "+82-10-5900-2026",
   "url": "https://pop-ski.github.io/",
   "image": "https://pop-ski.github.io/assets/store_hero.jpg",
@@ -318,6 +318,91 @@ textarea.input::placeholder{color:var(--slate-2)}
 .pv-toggle[aria-expanded="true"] .chev{transform:rotate(180deg)}
 .pv{margin-top:10px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px;font-family:inherit;font-size:12px;line-height:1.7;color:var(--ink-70);white-space:pre-wrap;word-break:break-word;max-height:240px;overflow:auto}
 
+/* ============ price table ============ */
+.pricecard{background:#fff;color:var(--ink);border-radius:var(--r-lg);padding:clamp(20px,2.4vw,32px);margin-top:clamp(26px,3.2vw,40px)}
+.pc-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;padding-bottom:16px;border-bottom:1px solid var(--line-2)}
+.pc-t{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:clamp(18px,1.55vw,22px);font-weight:800;letter-spacing:-.03em}
+.pc-t i{width:9px;height:9px;background:var(--lime);border:1px solid var(--ink);flex:none}
+.pc-badge{font-family:"Space Grotesk",sans-serif;font-size:10px;font-weight:600;letter-spacing:.16em;color:var(--ink);border:1px solid var(--line-2);border-radius:4px;padding:3px 6px;line-height:1}
+.pc-sub{font-size:12.5px;color:var(--slate);letter-spacing:-.01em}
+.ptables{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.5vw,18px);margin-top:clamp(18px,2.2vw,26px)}
+.ptable{border:1px solid var(--line);border-radius:var(--r);padding:16px 15px 10px;background:linear-gradient(180deg,#fff 0%,#FCFCFD 100%)}
+.ptable h3{font-size:14.5px;font-weight:800;letter-spacing:-.025em;line-height:1.35}
+.ptable .p-note{margin-top:4px}
+.p-note{font-size:11.5px;line-height:1.6;color:var(--slate-2);letter-spacing:-.01em}
+.ptable table{width:100%;border-collapse:collapse;margin-top:10px}
+.ptable caption{text-align:left}
+.ptable thead th{font-size:10px;font-weight:700;letter-spacing:.06em;color:var(--slate-2);text-align:right;padding:0 0 7px;border-bottom:1px solid var(--line-2);white-space:nowrap}
+.ptable thead th:first-child{text-align:left}
+.ptable tbody th{text-align:left;font-size:12.5px;font-weight:800;letter-spacing:-.02em;line-height:1.3;padding:10px 6px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.ptable tbody th small{display:block;margin-top:2px;font-family:"Space Grotesk",sans-serif;font-size:10px;font-weight:600;letter-spacing:.02em;color:var(--slate-2);white-space:nowrap}
+.ptable tbody td{text-align:right;padding:10px 0 10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.ptable tbody tr:last-child th,.ptable tbody tr:last-child td{border-bottom:0}
+.ptable .pr{display:flex;align-items:baseline;justify-content:flex-end;gap:5px;white-space:nowrap}
+.ptable .pr + .pr{margin-top:3px}
+.ptable .pr i{font-style:normal;font-size:10px;font-weight:600;color:var(--slate-2);letter-spacing:.02em}
+.ptable .pr b{font-family:"Space Grotesk",Pretendard,sans-serif;font-size:13px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.psplit{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(18px,2.4vw,32px);margin-top:clamp(20px,2.4vw,28px);padding-top:clamp(18px,2.2vw,24px);border-top:1px solid var(--line-2)}
+.pblock h4{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;font-weight:800;letter-spacing:-.02em}
+.p-tag{font-size:10.5px;font-weight:600;color:var(--ink);background:var(--steel);border:1px solid var(--line);border-radius:4px;padding:2px 6px;letter-spacing:-.01em}
+.tlist{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;margin-top:12px}
+.tlist li{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:12.5px}
+.tlist li b{font-weight:700;letter-spacing:-.02em}
+.tlist li span{font-family:"Space Grotesk",sans-serif;font-size:12px;color:var(--slate);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ilist{margin-top:12px}
+.ilist li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:12.5px;letter-spacing:-.015em}
+.ilist li b{font-family:"Space Grotesk",Pretendard,sans-serif;font-size:12.5px;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ilist li b.ask{font-family:Pretendard,sans-serif;font-size:11.5px;color:var(--slate);font-weight:600}
+.pblock .p-note{margin-top:10px}
+.pfoot{margin-top:clamp(16px,2vw,22px);padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;line-height:1.8;color:var(--slate-2);letter-spacing:-.01em}
+.pfoot b{color:var(--ink-70);font-weight:700}
+
+/* ============ quote v2 ============ */
+.qtitle{margin-top:clamp(40px,5vw,64px)}
+.qt-h{font-size:clamp(24px,2.6vw,34px);line-height:1.12;letter-spacing:-.04em;font-weight:800;color:#fff;margin-top:14px}
+.qt-p{margin-top:12px;font-size:14.5px;line-height:1.72;color:#A9AFB9;max-width:58ch;letter-spacing:-.01em}
+.qblock{padding:clamp(18px,2.2vw,24px) 0;border-bottom:1px solid var(--line)}
+.qblock.first{padding-top:0}
+.qk{font-size:13.5px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.qk em{font-style:normal;font-size:10.5px;font-weight:600;color:var(--slate-2);border:1px solid var(--line);border-radius:4px;padding:1px 5px;letter-spacing:.02em}
+.seg{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px}
+.segbtn{display:inline-flex;align-items:center;gap:7px;padding:10px 14px;border:1px solid var(--line-2);border-radius:999px;background:#fff;font-size:13px;font-weight:700;letter-spacing:-.02em;transition:background .18s,border-color .18s,color .18s}
+.segbtn:hover{border-color:var(--ink)}
+.segbtn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.segbtn small{font-family:"Space Grotesk",sans-serif;font-size:11px;font-weight:500;color:var(--slate-2);letter-spacing:.01em}
+.segbtn[aria-pressed="true"] small{color:#B7BDC6}
+.fhint{margin-top:9px;font-size:12px;line-height:1.6;color:var(--slate);letter-spacing:-.01em}
+.fhint b{color:var(--ink);font-weight:700}
+.prow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:11px}
+.pcell{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 13px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface)}
+.pn{font-size:13.5px;font-weight:800;letter-spacing:-.02em;line-height:1.3}
+.pn span{display:block;font-family:"Space Grotesk",Pretendard,sans-serif;font-size:11px;font-weight:600;color:var(--slate);letter-spacing:.01em;margin-top:1px}
+.saving{margin-top:12px;padding:11px 13px;border:1px solid var(--line-2);border-left:4px solid var(--lime);border-radius:var(--r-sm);background:var(--surface);font-size:12.5px;line-height:1.6;color:var(--ink-70);letter-spacing:-.01em}
+.saving b{font-family:"Space Grotesk",Pretendard,sans-serif;font-size:14px;color:var(--ink);letter-spacing:-.02em}
+.saving .nrm{font-family:"Space Grotesk",Pretendard,sans-serif;color:var(--slate);letter-spacing:.01em}
+.sum-cond{margin-top:9px;font-size:12px;line-height:1.6;color:var(--slate);letter-spacing:-.01em}
+@media (max-width:980px){
+  .ptables{grid-template-columns:1fr}
+  .psplit{grid-template-columns:1fr;gap:22px}
+}
+@media (max-width:640px){
+  .prow{grid-template-columns:1fr}
+  .tlist{grid-template-columns:1fr}
+  .ptable{padding:14px 12px 8px}
+  .segbtn{font-size:12.5px;padding:9px 12px}
+  .ptable tbody th{font-size:12px}
+  .ptable .pr b{font-size:12.5px}
+}
+@media (max-width:420px){
+  .ptable thead th{font-size:9px;letter-spacing:.02em}
+  .ptable tbody th{font-size:11.5px}
+  .ptable tbody th small{font-size:9px}
+  .ptable tbody td{padding-left:6px}
+  .ptable .pr{gap:4px}
+  .ptable .pr i{font-size:9px}
+  .ptable .pr b{font-size:11.5px}
+}
+
 /* ============ lesson ============ */
 .lesson{background:var(--surface);border-top:1px solid var(--line)}
 .lcards{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,1.8vw,22px)}
@@ -443,7 +528,7 @@ textarea.input::placeholder{color:var(--slate-2)}
   .steps{grid-template-columns:1fr;gap:26px}
   .loc-grid{grid-template-columns:1fr}
   .faq-grid{grid-template-columns:1fr;gap:24px}
-  .quote-grid{grid-template-columns:1fr;gap:14px}
+  .quote-grid{grid-template-columns:minmax(0,1fr);gap:14px}
   .qsum{position:static}
   .ft-top{grid-template-columns:1fr;gap:28px}
   .ft-links{grid-template-columns:1fr 1fr}
@@ -487,6 +572,7 @@ textarea.input::placeholder{color:var(--slate-2)}
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#rental">렌탈</a>
       <a href="#step-on">스텝온 입고</a>
+      <a href="#quote">요금표</a>
       <a href="#lesson">강습·리프트권</a>
       <a href="#guide">이용 안내</a>
       <a href="#location">오시는 길</a>
@@ -500,9 +586,10 @@ textarea.input::placeholder{color:var(--slate-2)}
   <div class="mnav" id="mnav">
     <a class="ml" href="#rental">렌탈 <span>01</span></a>
     <a class="ml" href="#step-on">스텝온 입고 <span>02</span></a>
-    <a class="ml" href="#lesson">강습·리프트권 <span>03</span></a>
-    <a class="ml" href="#guide">이용 안내 <span>04</span></a>
-    <a class="ml" href="#location">오시는 길 <span>05</span></a>
+    <a class="ml" href="#quote">요금표·견적 <span>03</span></a>
+    <a class="ml" href="#lesson">강습·리프트권 <span>04</span></a>
+    <a class="ml" href="#guide">이용 안내 <span>05</span></a>
+    <a class="ml" href="#location">오시는 길 <span>06</span></a>
     <a class="ml" href="https://talk.naver.com/WVNC1A4" target="_blank" rel="noopener">톡톡 문의 <span> TALK</span></a>
     <div class="m-foot">
       <a class="btn btn-lime full" href="#quote">견적 내기</a>
@@ -523,7 +610,7 @@ textarea.input::placeholder{color:var(--slate-2)}
         <span class="line">겨울을 즐기는 준비,</span>
         <span class="line"><span class="hl">팝스키</span>.</span>
       </h1>
-      <p class="lede">에덴밸리에서의 하루를 가볍게 시작하세요. 장비와 의류 렌탈부터 강습, 리프트권 할인까지 팝스키에서 함께 준비합니다.</p>
+      <p class="lede">에덴밸리에서의 하루를 가볍게 시작하세요. 장비와 의류 렌탈부터 강습, 26/27 시즌 리프트권 패키지까지 팝스키에서 함께 준비합니다.</p>
       <div class="hero-actions">
         <a class="btn btn-lime" href="#quote">견적 내기
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
@@ -604,7 +691,7 @@ textarea.input::placeholder{color:var(--slate-2)}
         <a class="btn btn-lime" href="https://talk.naver.com/WVNC1A4" target="_blank" rel="noopener">스텝온 렌탈 톡톡 문의
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg>
         </a>
-        <span class="stepon-note">스텝온 요금은 일반 장비 견적과 별도로 확인해 주세요.</span>
+        <span class="stepon-note">버튼 스텝온과 강습 요금은 별도 문의해 주세요.</span>
       </div>
     </div>
 
@@ -722,110 +809,240 @@ textarea.input::placeholder{color:var(--slate-2)}
 <section class="sec quote on-ink" id="quote">
   <div class="wrap">
     <div class="rv">
+      <div class="eyebrow">Price &amp; Quote · 26/27 Season</div>
+      <h2 class="h2">요금은 한눈에, 견적은 바로.</h2>
+      <p class="lede">26/27 시즌 요금표입니다. 이용일과 상품, 인원을 고르면 예상 금액이 바로 나옵니다.</p>
+    </div>
+
+    <!-- 요금표 -->
+    <div class="pricecard rv">
+      <div class="pc-top">
+        <div class="pc-t"><i aria-hidden="true"></i>한눈에 보는 요금표 <span class="pc-badge">26/27 SEASON</span></div>
+        <p class="pc-sub">1인 현금가 기준 · 소인은 초등학생 이하 · 의류·헬멧 별도</p>
+      </div>
+
+      <div class="ptables">
+        <article class="ptable">
+          <h3>리프트권 + 일반 장비 패키지</h3>
+          <p class="p-note">스키 또는 보드 장비 포함 · 의류·헬멧 별도</p>
+          <table>
+            <caption class="sr">리프트권과 일반 장비 패키지 요금</caption>
+            <thead><tr><th scope="col">이용권</th><th scope="col">주중</th><th scope="col">주말·공휴일</th></tr></thead>
+            <tbody>
+              <tr>
+                <th scope="row">반일권<small>4시간</small></th>
+                <td><span class="pr"><i>대인</i><b>46,000원</b></span><span class="pr"><i>소인</i><b>39,000원</b></span></td>
+                <td><span class="pr"><i>대인</i><b>54,000원</b></span><span class="pr"><i>소인</i><b>46,000원</b></span></td>
+              </tr>
+              <tr>
+                <th scope="row">2타임권<small>6시간 30분</small></th>
+                <td><span class="pr"><i>대인</i><b>64,000원</b></span><span class="pr"><i>소인</i><b>54,000원</b></span></td>
+                <td><span class="pr"><i>대인</i><b>75,000원</b></span><span class="pr"><i>소인</i><b>64,000원</b></span></td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="ptable">
+          <h3>리프트권만</h3>
+          <p class="p-note">개인 장비를 가져오셨을 때</p>
+          <table>
+            <caption class="sr">리프트권만 이용 요금</caption>
+            <thead><tr><th scope="col">이용권</th><th scope="col">주중</th><th scope="col">주말·공휴일</th></tr></thead>
+            <tbody>
+              <tr>
+                <th scope="row">반일권<small>4시간</small></th>
+                <td><span class="pr"><i>대인</i><b>36,000원</b></span><span class="pr"><i>소인</i><b>29,000원</b></span></td>
+                <td><span class="pr"><i>대인</i><b>41,000원</b></span><span class="pr"><i>소인</i><b>33,000원</b></span></td>
+              </tr>
+              <tr>
+                <th scope="row">2타임권<small>6시간 30분</small></th>
+                <td><span class="pr"><i>대인</i><b>50,000원</b></span><span class="pr"><i>소인</i><b>40,000원</b></span></td>
+                <td><span class="pr"><i>대인</i><b>58,000원</b></span><span class="pr"><i>소인</i><b>47,000원</b></span></td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="ptable">
+          <h3>일반 장비만</h3>
+          <p class="p-note">리프트권 별도 · 대인·소인 요금 동일</p>
+          <table>
+            <caption class="sr">일반 장비만 이용 요금</caption>
+            <thead><tr><th scope="col">이용권</th><th scope="col">주중</th><th scope="col">주말·공휴일</th></tr></thead>
+            <tbody>
+              <tr>
+                <th scope="row">반일권<small>4시간</small></th>
+                <td><span class="pr"><b>10,000원</b></span></td>
+                <td><span class="pr"><b>15,000원</b></span></td>
+              </tr>
+              <tr>
+                <th scope="row">2타임권<small>6시간 30분</small></th>
+                <td><span class="pr"><b>15,000원</b></span></td>
+                <td><span class="pr"><b>20,000원</b></span></td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+      </div>
+
+      <div class="psplit">
+        <div class="pblock">
+          <h4>리프트 이용 시간 <span class="p-tag">정설 16:30–18:00 이용 불가</span></h4>
+          <ul class="tlist">
+            <li><b>오전권</b><span>10:00–14:00</span></li>
+            <li><b>오후 A</b><span>11:00–15:00</span></li>
+            <li><b>오후 B</b><span>12:30–16:30</span></li>
+            <li><b>야간권</b><span>18:00–22:00</span></li>
+            <li><b>주간권</b><span>10:00–16:30</span></li>
+            <li><b>오후저녁권</b><span>12:30–20:30</span></li>
+          </ul>
+          <p class="p-note">반일권 4시간 — 오전권·오후 A·오후 B·야간권 / 2타임권 6시간 30분 — 주간권·오후저녁권</p>
+        </div>
+        <div class="pblock">
+          <h4>의류·추가 용품 <span class="p-tag">단품 대여</span></h4>
+          <ul class="ilist">
+            <li><span>고급 의류(스키복·보드복)</span><b>10,000원</b></li>
+            <li><span>헬멧</span><b>5,000원</b></li>
+            <li><span>바이저 헬멧(고글 일체형)</span><b>15,000원</b></li>
+            <li><span>엉덩이 보호대</span><b>5,000원</b></li>
+            <li><span>고글</span><b class="ask">요금 별도 문의</b></li>
+            <li><span>버튼 스텝온 · 강습</span><b class="ask">별도 문의</b></li>
+          </ul>
+          <p class="p-note">의류 등급 변경 시 추가 요금이 발생합니다.</p>
+        </div>
+      </div>
+
+      <p class="pfoot">※ 표시 요금은 <b>1인 현금가</b> 기준입니다. ※ 에덴밸리 리프트권 정상가는 반일 대인 55,000원·소인 44,000원, 2타임 대인 77,000원·소인 62,000원으로, 리프트권 패키지 이용 시 정상가보다 저렴합니다. ※ 정설 시간(16:30–18:00)에는 리프트를 이용할 수 없습니다.</p>
+    </div>
+
+    <div class="qtitle rv">
       <div class="eyebrow">Quote · 견적 계산기</div>
-      <h2 class="h2">내게 필요한 만큼, 견적 내기.</h2>
-      <p class="lede">함께 가는 인원과 필요한 렌탈 수량을 골라보세요. 예상 금액을 확인하고 네이버 톡톡으로 문의하세요.</p>
+      <h3 class="qt-h">내게 필요한 만큼, 견적 내기.</h3>
+      <p class="qt-p">이용일·상품·시간과 인원, 의류·용품 수량을 고르면 예상 금액이 바로 나옵니다. 패키지를 고르면 에덴밸리 리프트권 정상가와 비교한 절약 금액도 함께 보여드립니다.</p>
     </div>
 
     <div class="quote-grid">
       <div class="qform rv">
         <noscript>
-          <p class="sum-note" style="display:block;padding:14px;background:#ECEEF1;border-radius:12px;color:#111214">견적 계산을 사용하려면 브라우저의 JavaScript를 켜 주세요. 기본 대여료는 스키·스노우보드 10,000원, 의류 10,000원, 헬멧 5,000원, 바이저 헬멧 15,000원, 엉덩이 보호대 5,000원입니다. 고글 대여료는 별도 문의해 주세요.</p>
+          <p class="sum-note" style="display:block;padding:14px;background:#ECEEF1;border-radius:12px;color:#111214">견적 계산을 사용하려면 브라우저의 JavaScript를 켜 주세요. 26/27 시즌 요금(1인 현금가)은 리프트권+장비 패키지 기준 주중 반일 대인 46,000원·소인 39,000원, 주말·공휴일 반일 대인 54,000원·소인 46,000원이며, 의류 10,000원·헬멧 5,000원·바이저 헬멧 15,000원·엉덩이 보호대 5,000원입니다. 고글·버튼 스텝온·강습은 별도 문의해 주세요.</p>
         </noscript>
 
-        <div class="qrow-2">
-          <label class="field">
-            <span class="flabel">방문 예정일 <em>선택</em></span>
-            <input class="input" type="date" id="qDate" autocomplete="off">
-          </label>
-          <div class="field">
-            <span class="flabel">이용 인원 <em>명</em></span>
-            <div class="stepper" style="align-self:flex-start">
-              <button type="button" class="sbtn" data-people="-1" aria-label="인원 줄이기">−</button>
-              <span class="pval" id="peopleVal" aria-live="polite">2</span>
-              <button type="button" class="sbtn" data-people="1" aria-label="인원 늘리기">+</button>
+        <div class="qblock first">
+          <h3 class="qk">이용일</h3>
+          <div class="seg" role="group" aria-label="이용일 구분">
+            <button type="button" class="segbtn" data-day="weekday" aria-pressed="true">주중</button>
+            <button type="button" class="segbtn" data-day="weekend" aria-pressed="false">주말·공휴일</button>
+          </div>
+          <div class="qrow-2" style="margin-top:12px">
+            <label class="field" style="grid-column:1 / -1">
+              <span class="flabel">방문 예정일 <em>선택</em></span>
+              <input class="input" type="date" id="qDate" autocomplete="off">
+            </label>
+          </div>
+          <p class="fhint" id="dayHint" aria-live="polite">날짜를 선택하면 주중·주말이 자동 반영됩니다. 공휴일은 [주말·공휴일]을 직접 선택해 주세요.</p>
+        </div>
+
+        <div class="qblock">
+          <h3 class="qk">이용 상품</h3>
+          <div class="seg" role="group" aria-label="이용 상품">
+            <button type="button" class="segbtn" data-product="package" aria-pressed="true">리프트권 + 장비 패키지</button>
+            <button type="button" class="segbtn" data-product="lift" aria-pressed="false">리프트권만</button>
+            <button type="button" class="segbtn" data-product="gear" aria-pressed="false">일반 장비만</button>
+            <button type="button" class="segbtn" data-product="wear" aria-pressed="false">의류·용품만</button>
+          </div>
+          <p class="fhint" id="prodHint">리프트권과 스키·보드 장비가 포함돼요. 의류·헬멧·보호대는 별도입니다.</p>
+        </div>
+
+        <div class="qblock" id="timeBlock">
+          <h3 class="qk">이용 시간 <em>리프트 이용 시간</em></h3>
+          <div class="seg" role="group" aria-label="이용 시간" id="timeSeg"></div>
+          <p class="fhint" id="timeHint">2타임권은 6시간 30분이며, 정설 시간 16:30–18:00에는 리프트를 이용할 수 없습니다.</p>
+        </div>
+
+        <div class="qblock" id="peopleBlock">
+          <h3 class="qk">이용 인원 <em>소인은 초등학생 이하</em></h3>
+          <div class="prow">
+            <div class="pcell">
+              <div class="pn">대인<span id="adultPrice">46,000원 / 1인</span></div>
+              <div class="stepper">
+                <button type="button" class="sbtn" data-p="adult" data-step="-1" aria-label="대인 줄이기">−</button>
+                <span class="pval" id="adultVal" aria-live="polite">2</span>
+                <button type="button" class="sbtn" data-p="adult" data-step="1" aria-label="대인 늘리기">+</button>
+              </div>
+            </div>
+            <div class="pcell">
+              <div class="pn">소인<span id="childPrice">39,000원 / 1인</span></div>
+              <div class="stepper">
+                <button type="button" class="sbtn" data-p="child" data-step="-1" aria-label="소인 줄이기">−</button>
+                <span class="pval" id="childVal" aria-live="polite">0</span>
+                <button type="button" class="sbtn" data-p="child" data-step="1" aria-label="소인 늘리기">+</button>
+              </div>
             </div>
           </div>
         </div>
 
-        <div class="qhead">
-          <h3>필요한 렌탈 고르기</h3>
-          <p>품목별 필요한 수량을 각각 선택해 주세요. 인원을 바꾸어도 선택한 렌탈 수량은 유지됩니다.</p>
+        <div class="qblock">
+          <h3 class="qk">의류·용품 대여 <em>선택</em></h3>
+          <p class="fhint" style="margin-top:4px">의류는 1인 1벌까지 대여할 수 있습니다. 의류·헬멧·보호대는 패키지에 포함되지 않습니다.</p>
+          <ul class="items" id="extras">
+            <li class="item" data-id="wear" data-price="10000" data-name="고급 의류(스키복·보드복)">
+              <div class="it-txt"><span class="it-name">고급 의류(스키복·보드복)</span><span class="it-price">10,000원</span></div>
+              <div class="stepper">
+                <button type="button" class="sbtn" data-act="dec" aria-label="고급 의류 수량 줄이기">−</button>
+                <span class="qty" data-qty>0</span>
+                <button type="button" class="sbtn" data-act="inc" aria-label="고급 의류 수량 늘리기">+</button>
+              </div>
+            </li>
+            <li class="item" data-id="helmet" data-price="5000" data-name="헬멧">
+              <div class="it-txt"><span class="it-name">헬멧</span><span class="it-price">5,000원</span></div>
+              <div class="stepper">
+                <button type="button" class="sbtn" data-act="dec" aria-label="헬멧 수량 줄이기">−</button>
+                <span class="qty" data-qty>0</span>
+                <button type="button" class="sbtn" data-act="inc" aria-label="헬멧 수량 늘리기">+</button>
+              </div>
+            </li>
+            <li class="item" data-id="visor" data-price="15000" data-name="바이저 헬멧(고글 일체형)">
+              <div class="it-txt"><span class="it-name">바이저 헬멧(고글 일체형)</span><span class="it-price">15,000원</span></div>
+              <div class="stepper">
+                <button type="button" class="sbtn" data-act="dec" aria-label="바이저 헬멧 수량 줄이기">−</button>
+                <span class="qty" data-qty>0</span>
+                <button type="button" class="sbtn" data-act="inc" aria-label="바이저 헬멧 수량 늘리기">+</button>
+              </div>
+            </li>
+            <li class="item" data-id="pad" data-price="5000" data-name="엉덩이 보호대">
+              <div class="it-txt"><span class="it-name">엉덩이 보호대</span><span class="it-price">5,000원</span></div>
+              <div class="stepper">
+                <button type="button" class="sbtn" data-act="dec" aria-label="엉덩이 보호대 수량 줄이기">−</button>
+                <span class="qty" data-qty>0</span>
+                <button type="button" class="sbtn" data-act="inc" aria-label="엉덩이 보호대 수량 늘리기">+</button>
+              </div>
+            </li>
+            <li class="item" data-id="goggle" data-price="" data-name="고글">
+              <div class="it-txt"><span class="it-name">고글</span><span class="it-price">요금 별도 문의</span></div>
+              <div class="stepper">
+                <button type="button" class="sbtn" data-act="dec" aria-label="고글 수량 줄이기">−</button>
+                <span class="qty" data-qty>0</span>
+                <button type="button" class="sbtn" data-act="inc" aria-label="고글 수량 늘리기">+</button>
+              </div>
+            </li>
+          </ul>
         </div>
 
-        <ul class="items" id="items">
-          <li class="item" data-id="ski" data-price="10000" data-name="스키 장비 대여">
-            <div class="it-txt"><span class="it-name">스키 장비 대여</span><span class="it-price">10,000원</span></div>
-            <div class="stepper">
-              <button type="button" class="sbtn" data-act="dec" aria-label="스키 장비 대여 수량 줄이기">−</button>
-              <span class="qty" data-qty>0</span>
-              <button type="button" class="sbtn" data-act="inc" aria-label="스키 장비 대여 수량 늘리기">+</button>
-            </div>
-          </li>
-          <li class="item" data-id="board" data-price="10000" data-name="스노우보드 장비 대여">
-            <div class="it-txt"><span class="it-name">스노우보드 장비 대여</span><span class="it-price">10,000원</span></div>
-            <div class="stepper">
-              <button type="button" class="sbtn" data-act="dec" aria-label="스노우보드 장비 대여 수량 줄이기">−</button>
-              <span class="qty" data-qty>0</span>
-              <button type="button" class="sbtn" data-act="inc" aria-label="스노우보드 장비 대여 수량 늘리기">+</button>
-            </div>
-          </li>
-          <li class="item" data-id="wear" data-price="10000" data-name="스키복·보드복 대여">
-            <div class="it-txt"><span class="it-name">스키복·보드복 대여</span><span class="it-price">10,000원</span></div>
-            <div class="stepper">
-              <button type="button" class="sbtn" data-act="dec" aria-label="스키복·보드복 대여 수량 줄이기">−</button>
-              <span class="qty" data-qty>0</span>
-              <button type="button" class="sbtn" data-act="inc" aria-label="스키복·보드복 대여 수량 늘리기">+</button>
-            </div>
-          </li>
-          <li class="item" data-id="helmet" data-price="5000" data-name="헬멧 대여">
-            <div class="it-txt"><span class="it-name">헬멧 대여</span><span class="it-price">5,000원</span></div>
-            <div class="stepper">
-              <button type="button" class="sbtn" data-act="dec" aria-label="헬멧 대여 수량 줄이기">−</button>
-              <span class="qty" data-qty>0</span>
-              <button type="button" class="sbtn" data-act="inc" aria-label="헬멧 대여 수량 늘리기">+</button>
-            </div>
-          </li>
-          <li class="item" data-id="goggle" data-price="" data-name="고글 대여">
-            <div class="it-txt"><span class="it-name">고글 대여</span><span class="it-price">요금 별도 문의</span></div>
-            <div class="stepper">
-              <button type="button" class="sbtn" data-act="dec" aria-label="고글 대여 수량 줄이기">−</button>
-              <span class="qty" data-qty>0</span>
-              <button type="button" class="sbtn" data-act="inc" aria-label="고글 대여 수량 늘리기">+</button>
-            </div>
-          </li>
-          <li class="item" data-id="visor" data-price="15000" data-name="바이저 헬멧 대여(고글 일체형)">
-            <div class="it-txt"><span class="it-name">바이저 헬멧 대여(고글 일체형)</span><span class="it-price">15,000원</span></div>
-            <div class="stepper">
-              <button type="button" class="sbtn" data-act="dec" aria-label="바이저 헬멧 대여 수량 줄이기">−</button>
-              <span class="qty" data-qty>0</span>
-              <button type="button" class="sbtn" data-act="inc" aria-label="바이저 헬멧 대여 수량 늘리기">+</button>
-            </div>
-          </li>
-          <li class="item" data-id="pad" data-price="5000" data-name="엉덩이 보호대 대여">
-            <div class="it-txt"><span class="it-name">엉덩이 보호대 대여</span><span class="it-price">5,000원</span></div>
-            <div class="stepper">
-              <button type="button" class="sbtn" data-act="dec" aria-label="엉덩이 보호대 대여 수량 줄이기">−</button>
-              <span class="qty" data-qty>0</span>
-              <button type="button" class="sbtn" data-act="inc" aria-label="엉덩이 보호대 대여 수량 늘리기">+</button>
-            </div>
-          </li>
-        </ul>
-
-        <div class="qhead">
-          <h3>함께 상담받기 <em>선택</em></h3>
-          <p>강습·리프트권 요금은 렌탈 합계에 포함되지 않습니다.</p>
-        </div>
-        <div class="chips">
-          <label class="chk"><input type="checkbox" name="consult" value="스키 강습"><span class="chip">스키 강습</span></label>
-          <label class="chk"><input type="checkbox" name="consult" value="보드 강습"><span class="chip">보드 강습</span></label>
-          <label class="chk"><input type="checkbox" name="consult" value="리프트권 할인"><span class="chip">리프트권 할인</span></label>
+        <div class="qblock">
+          <h3 class="qk">함께 상담 <em>선택</em></h3>
+          <p class="fhint" style="margin-top:4px">강습·버튼 스텝온 요금은 예상 금액에 포함되지 않습니다.</p>
+          <div class="chips">
+            <label class="chk"><input type="checkbox" name="consult" value="스키 강습"><span class="chip">스키 강습</span></label>
+            <label class="chk"><input type="checkbox" name="consult" value="보드 강습"><span class="chip">보드 강습</span></label>
+            <label class="chk"><input type="checkbox" name="consult" value="버튼 스텝온"><span class="chip">버튼 스텝온</span></label>
+          </div>
         </div>
 
-        <div class="qhead" style="border-top:0;padding-top:0">
+        <div class="qblock" style="border-bottom:0;padding-bottom:0">
           <label class="field" for="qNote">
-            <span class="flabel">이용 시간·요청사항 <em>선택</em></span>
-            <textarea class="input ta" id="qNote" rows="3" placeholder="예) 오전 9시 도착 / 스키 165cm, 부츠 260mm"></textarea>
+            <span class="flabel">요청사항 <em>선택</em></span>
+            <textarea class="input ta" id="qNote" rows="3" placeholder="예) 오전 9시 30분 도착 / 스키 165cm, 부츠 260mm / 보드 150cm"></textarea>
           </label>
         </div>
 
@@ -835,16 +1052,18 @@ textarea.input::placeholder{color:var(--slate-2)}
         </div>
       </div>
 
-      <aside class="qsum rv" style="--d:80ms" aria-label="예상 렌탈 금액">
-        <h3>예상 렌탈 금액</h3>
+      <aside class="qsum rv" style="--d:80ms" aria-label="예상 금액">
+        <h3>예상 합계</h3>
         <div class="total"><span id="totalVal" aria-live="polite">0</span><span class="won">원</span></div>
-        <p class="sum-note">기본 대여료를 합산한 예상 금액입니다. 대여 시간과 예약 가능 여부는 상담으로 확인해 주세요.</p>
+        <p class="sum-note">1인 현금가 기준 예상 금액입니다. 예약 가능 여부는 상담으로 확인해 주세요.</p>
+        <p class="sum-cond" id="sumCond"></p>
         <ul class="bk" id="breakdown"></ul>
-        <p class="empty" id="emptyNote">필요한 품목의 수량을 선택하면 예상 금액이 바로 나와요.</p>
+        <p class="saving" id="savingRow" hidden>에덴밸리 리프트권 정상가 <span class="nrm" id="normalVal">0원</span> 대비 <b id="saveVal">0원</b> 저렴합니다.</p>
+        <p class="empty" id="emptyNote">이용 인원이나 의류·용품 수량을 선택하면 예상 금액이 바로 나와요.</p>
 
         <button type="button" class="btn btn-lime full" id="btnCopy">견적 복사 후 톡톡 문의하기</button>
         <p class="tny">버튼을 누르면 견적이 복사되고 톡톡으로 이동합니다. 대화창에 붙여넣어 보내주세요.</p>
-        <button type="button" class="btn btn-line full" id="btnSms">문자로 견적 보내기</button>
+        <button type="button" class="btn btn-line full" id="btnSms">문자로 견적 보내기 (010-5900-2026)</button>
 
         <button type="button" class="pv-toggle" id="pvToggle" aria-expanded="false" aria-controls="pvBox">
           보낼 문의 내용 확인 <span class="chev" aria-hidden="true">⌄</span>
@@ -862,7 +1081,7 @@ textarea.input::placeholder{color:var(--slate-2)}
       <div>
         <div class="eyebrow">Lesson &amp; Lift</div>
         <h2 class="h2" style="margin-top:16px">배우는 즐거움까지,<br>함께 준비해요.</h2>
-        <p class="lede">강습부터 리프트권 할인까지. 스키장에서 보낼 하루를 계획해 보세요.</p>
+        <p class="lede">강습부터 리프트권 패키지까지. 스키장에서 보낼 하루를 계획해 보세요.</p>
       </div>
       <div class="sec-count">LESSON / <b>LIFT</b></div>
     </div>
@@ -876,8 +1095,8 @@ textarea.input::placeholder{color:var(--slate-2)}
       </article>
       <article class="lcard rv" style="--d:90ms">
         <div class="lno dsp">02</div>
-        <h3>리프트권 할인</h3>
-        <p>희망 이용일과 시간에 맞는 리프트권 할인 조건을 안내합니다. 렌탈·강습 이용 구성과 함께 확인해 주세요.</p>
+        <h3>리프트권 패키지</h3>
+        <p>에덴밸리 리프트권 정상가보다 저렴한 26/27 시즌 리프트권·장비 패키지를 준비했습니다. 이용일과 시간을 골라 요금표에서 확인하세요.</p>
         <div class="lbar"></div>
       </article>
     </div>
@@ -981,8 +1200,8 @@ textarea.input::placeholder{color:var(--slate-2)}
         <p class="faq-a">스키와 스노보드 강습을 운영합니다. 희망 날짜와 참여 인원, 경험 여부를 바탕으로 가능한 강습 일정과 구성을 확인해 주세요.</p>
       </details>
       <details class="faq-item">
-        <summary>렌탈 요금과 리프트권 할인 조건은 어디서 보나요? <span class="ico" aria-hidden="true"></span></summary>
-        <p class="faq-a">견적 내기에서 장비·의류·보호장비의 기본 대여료와 예상 합계를 확인할 수 있습니다. 리프트권 할인 조건과 강습 요금은 함께 상담받기에서 선택해 문의해 주세요.</p>
+        <summary>렌탈·리프트권 요금은 어디서 보나요? <span class="ico" aria-hidden="true"></span></summary>
+        <p class="faq-a">견적 내기에서 26/27 시즌 요금표와 견적 계산기를 함께 볼 수 있습니다. 리프트권+장비 패키지는 주중 반일 대인 46,000원·소인 39,000원, 주말·공휴일 반일 대인 54,000원·소인 46,000원이고, 의류 10,000원·헬멧 5,000원·바이저 헬멧 15,000원·엉덩이 보호대 5,000원은 별도입니다. 강습과 버튼 스텝온은 함께 상담에서 선택해 문의해 주세요.</p>
       </details>
       <details class="faq-item">
         <summary>주차와 대중교통 이용이 가능한가요? <span class="ico" aria-hidden="true"></span></summary>
@@ -1063,90 +1282,314 @@ document.documentElement.classList.add('js');
     toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2800);
   }
 
-  /* ---------- quote calculator ---------- */
+  /* ---------- quote calculator (26/27 시즌 요금표) ---------- */
   var TALK = 'https://talk.naver.com/WVNC1A4';
   var PHONE = '01059002026';
-  var items = Array.prototype.slice.call(document.querySelectorAll('#items .item'));
-  var peopleVal = document.getElementById('peopleVal');
+
+  /* 1인 현금가 기준 */
+  var RATE = {
+    package: {
+      weekday: { half: { adult: 46000, child: 39000 }, full: { adult: 64000, child: 54000 } },
+      weekend: { half: { adult: 54000, child: 46000 }, full: { adult: 75000, child: 64000 } }
+    },
+    lift: {
+      weekday: { half: { adult: 36000, child: 29000 }, full: { adult: 50000, child: 40000 } },
+      weekend: { half: { adult: 41000, child: 33000 }, full: { adult: 58000, child: 47000 } }
+    },
+    gear: {
+      weekday: { half: 10000, full: 15000 },
+      weekend: { half: 15000, full: 20000 }
+    }
+  };
+  var NORMAL = { half: { adult: 55000, child: 44000 }, full: { adult: 77000, child: 62000 } };
+  var TIMES = {
+    lift: [
+      { id: 'am',    name: '오전권',     range: '10:00–14:00', dur: 'half' },
+      { id: 'pmA',   name: '오후 A',     range: '11:00–15:00', dur: 'half' },
+      { id: 'pmB',   name: '오후 B',     range: '12:30–16:30', dur: 'half' },
+      { id: 'night', name: '야간권',     range: '18:00–22:00', dur: 'half' },
+      { id: 'day',   name: '주간권',     range: '10:00–16:30', dur: 'full' },
+      { id: 'eve',   name: '오후저녁권', range: '12:30–20:30', dur: 'full' }
+    ],
+    gear: [
+      { id: 'gearHalf', name: '반일권',   range: '4시간',      dur: 'half' },
+      { id: 'gearFull', name: '2타임권', range: '6시간 30분', dur: 'full' }
+    ]
+  };
+  var DUR_NAME = { half: '반일권 4시간', full: '2타임권 6시간 30분' };
+  var PRODUCT_NAME = {
+    package: '리프트권 + 일반 장비 패키지',
+    lift: '리프트권만',
+    gear: '일반 장비만',
+    wear: '의류·용품만'
+  };
+  var PRODUCT_SHORT = { package: '리프트+장비 패키지', lift: '리프트권', gear: '일반 장비', wear: '의류·용품' };
+  var PRODUCT_HINT = {
+    package: '리프트권과 스키·보드 장비가 포함돼요. 의류·헬멧·보호대는 별도입니다.',
+    lift: '개인 장비를 가져오셨다면 리프트권만 선택하세요. 의류·용품은 별도입니다.',
+    gear: '리프트권 없이 장비만 빌려요. 대인·소인 요금이 같습니다.',
+    wear: '리프트권·장비 없이 의류와 용품만 빌려요. 수량으로 금액이 계산됩니다.'
+  };
+
+  var state = { day: 'weekday', product: 'package', timeId: 'am', adult: 2, child: 0 };
+
+  var dayBtns = Array.prototype.slice.call(document.querySelectorAll('[data-day]'));
+  var prodBtns = Array.prototype.slice.call(document.querySelectorAll('[data-product]'));
+  var timeSeg = document.getElementById('timeSeg');
+  var timeBlock = document.getElementById('timeBlock');
+  var peopleBlock = document.getElementById('peopleBlock');
+  var timeHint = document.getElementById('timeHint');
+  var dayHint = document.getElementById('dayHint');
+  var prodHint = document.getElementById('prodHint');
+  var sumCond = document.getElementById('sumCond');
+  var adultVal = document.getElementById('adultVal');
+  var childVal = document.getElementById('childVal');
+  var adultPrice = document.getElementById('adultPrice');
+  var childPrice = document.getElementById('childPrice');
   var dateEl = document.getElementById('qDate');
   var noteEl = document.getElementById('qNote');
   var totalEl = document.getElementById('totalVal');
   var bkEl = document.getElementById('breakdown');
   var emptyEl = document.getElementById('emptyNote');
+  var savingRow = document.getElementById('savingRow');
+  var normalVal = document.getElementById('normalVal');
+  var saveVal = document.getElementById('saveVal');
   var pvBox = document.getElementById('pvBox');
   var pvToggle = document.getElementById('pvToggle');
-  var people = 2;
+  var extraLis = Array.prototype.slice.call(document.querySelectorAll('#extras .item'));
 
-  function qtyOf(li){ return parseInt(li.querySelector('[data-qty]').textContent, 10) || 0; }
-  function priceOf(li){ var p = li.getAttribute('data-price'); return p ? parseInt(p, 10) : null; }
   function won(n){ return n.toLocaleString('ko-KR'); }
-  function pad(n){ return n < 10 ? '0' + n : '' + n; }
-
-  function selected(){
-    return items.map(function(li){
-      return { name: li.getAttribute('data-name'), price: priceOf(li), qty: qtyOf(li) };
-    }).filter(function(x){ return x.qty > 0; });
+  function dayName(){ return state.day === 'weekend' ? '주말·공휴일' : '주중'; }
+  function withLift(){ return state.product === 'package' || state.product === 'lift'; }
+  function timeList(){
+    if (withLift()) { return TIMES.lift; }
+    if (state.product === 'gear') { return TIMES.gear; }
+    return [];
+  }
+  function timeObj(){
+    var list = timeList();
+    for (var i = 0; i < list.length; i++) { if (list[i].id === state.timeId) { return list[i]; } }
+    return list[0] || null;
+  }
+  function perPerson(who){
+    var t = timeObj();
+    if (!t) { return 0; }
+    if (state.product === 'gear') { return RATE.gear[state.day][t.dur]; }
+    return RATE[state.product][state.day][t.dur][who];
+  }
+  function liftTotal(){ return state.adult * perPerson('adult') + state.child * perPerson('child'); }
+  function extraOf(li){
+    var p = li.getAttribute('data-price');
+    return { name: li.getAttribute('data-name'), price: p ? parseInt(p, 10) : null, qty: parseInt(li.querySelector('[data-qty]').textContent, 10) || 0 };
+  }
+  function extraLines(){
+    return extraLis.map(extraOf).filter(function(x){ return x.qty > 0; });
+  }
+  function extraTotal(){
+    return extraLines().reduce(function(sum, x){ return sum + (x.price || 0) * x.qty; }, 0);
+  }
+  function totalOf(){ return liftTotal() + extraTotal(); }
+  function hasAnything(){
+    var people = state.product !== 'wear' && (state.adult + state.child > 0);
+    return people || extraLines().length > 0;
+  }
+  function normalTotal(){
+    var t = timeObj();
+    if (!t) { return 0; }
+    return state.adult * NORMAL[t.dur].adult + state.child * NORMAL[t.dur].child;
+  }
+  function saveInfo(){
+    if (!withLift()) { return { normal: 0, save: 0 }; }
+    var normal = normalTotal();
+    var save = normal - liftTotal();
+    return { normal: normal, save: save > 0 ? save : 0 };
+  }
+  function consultList(){
+    return Array.prototype.slice.call(document.querySelectorAll('input[name="consult"]:checked')).map(function(i){ return i.value; });
   }
 
-  function totalOf(){
-    return selected().reduce(function(sum, x){ return sum + (x.price || 0) * x.qty; }, 0);
-  }
-
-  function buildMessage(){
-    var picks = selected();
-    var lines = ['[팝스키 렌탈 견적 문의]'];
-    lines.push('방문 예정일: ' + (dateEl.value || '미정'));
-    lines.push('이용 인원: ' + people + '명');
-    lines.push('');
-    if (!picks.length) {
-      lines.push('· 필요한 렌탈 품목: 상담 후 결정');
-    } else {
-      picks.forEach(function(x){
-        if (x.price === null) { lines.push('· ' + x.name + ' ' + x.qty + '개 (요금 별도 문의)'); }
-        else { lines.push('· ' + x.name + ' ' + x.qty + '개 × ' + won(x.price) + '원 = ' + won(x.price * x.qty) + '원'); }
+  function renderTimeSeg(){
+    var list = timeList();
+    timeSeg.innerHTML = '';
+    list.forEach(function(t){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'segbtn';
+      b.setAttribute('data-time', t.id);
+      b.setAttribute('aria-pressed', t.id === state.timeId ? 'true' : 'false');
+      var nb = document.createElement('b');
+      nb.textContent = t.name;
+      var sm = document.createElement('small');
+      sm.textContent = t.range;
+      b.appendChild(nb);
+      b.appendChild(sm);
+      b.addEventListener('click', function(){
+        state.timeId = t.id;
+        renderTimeSeg();
+        render();
       });
+      timeSeg.appendChild(b);
+    });
+    if (timeHint) {
+      timeHint.textContent = state.product === 'gear'
+        ? '반일권은 4시간, 2타임권은 6시간 30분입니다.'
+        : '2타임권은 6시간 30분이며, 정설 시간 16:30–18:00에는 리프트를 이용할 수 없습니다.';
     }
-    var consults = Array.prototype.slice.call(document.querySelectorAll('input[name="consult"]:checked')).map(function(i){ return i.value; });
-    if (consults.length) { lines.push('', '함께 상담: ' + consults.join(', ')); }
-    var note = noteEl.value.trim();
-    if (note) { lines.push('이용 시간·요청사항: ' + note.replace(/\n/g, ' / ')); }
-    var total = totalOf();
-    lines.push('');
-    lines.push('예상 합계: ' + won(total) + '원');
-    lines.push('※ 강습·리프트권 요금은 포함되지 않았습니다.');
-    lines.push('※ 대여 시간과 예약 가능 여부는 상담으로 확인해 주세요.');
-    if (consults.length) { lines.push('※ 함께 상담 항목의 요금은 별도로 안내받아야 합니다.'); }
-    return lines.join('\n');
   }
 
   function render(){
-    var picks = selected();
-    var total = totalOf();
-    totalEl.textContent = won(total);
+    var t = timeObj();
+    var showLift = state.product !== 'wear';
+    timeBlock.style.display = showLift ? '' : 'none';
+    peopleBlock.style.display = showLift ? '' : 'none';
 
+    adultVal.textContent = state.adult;
+    childVal.textContent = state.child;
+    adultPrice.textContent = won(perPerson('adult')) + '원 / 1인';
+    childPrice.textContent = won(perPerson('child')) + '원 / 1인';
+
+    Array.prototype.slice.call(document.querySelectorAll('[data-p]')).forEach(function(btn){
+      var who = btn.getAttribute('data-p');
+      if (btn.getAttribute('data-step') === '-1') { btn.disabled = state[who] === 0; }
+    });
+
+    /* breakdown */
     bkEl.innerHTML = '';
-    picks.forEach(function(x){
+    var lines = [];
+    if (showLift && state.adult > 0) {
+      lines.push({ label: PRODUCT_SHORT[state.product] + ' 대인 × ' + state.adult, price: perPerson('adult') * state.adult });
+    }
+    if (showLift && state.child > 0) {
+      lines.push({ label: PRODUCT_SHORT[state.product] + ' 소인 × ' + state.child, price: perPerson('child') * state.child });
+    }
+    extraLines().forEach(function(x){
+      lines.push({ label: x.name + ' × ' + x.qty, price: x.price === null ? null : x.price * x.qty });
+    });
+    lines.forEach(function(l){
       var li = document.createElement('li');
-      var l = document.createElement('span');
-      l.textContent = x.name + ' × ' + x.qty;
+      var s = document.createElement('span');
+      s.textContent = l.label;
       var b = document.createElement('b');
-      if (x.price === null) { b.textContent = '별도 문의'; b.className = 'alt'; }
-      else { b.textContent = won(x.price * x.qty) + '원'; }
-      li.appendChild(l); li.appendChild(b);
+      if (l.price === null) { b.textContent = '별도 문의'; b.className = 'alt'; }
+      else { b.textContent = won(l.price) + '원'; }
+      li.appendChild(s);
+      li.appendChild(b);
       bkEl.appendChild(li);
     });
 
-    emptyEl.style.display = picks.length ? 'none' : 'block';
-    items.forEach(function(li){ li.classList.toggle('on', qtyOf(li) > 0); });
+    totalEl.textContent = won(totalOf());
+    emptyEl.style.display = lines.length ? 'none' : 'block';
+
+    var s = saveInfo();
+    if (s.normal > 0) {
+      savingRow.hidden = false;
+      normalVal.textContent = won(s.normal) + '원';
+      saveVal.textContent = won(s.save) + '원';
+    } else {
+      savingRow.hidden = true;
+    }
+
+    var cond = dayName();
+    if (t) { cond += ' · ' + t.name + ' ' + t.range; }
+    cond += state.product === 'wear' ? ' · 의류·용품만' : ' · 대인 ' + state.adult + ' / 소인 ' + state.child;
+    sumCond.textContent = cond;
+
+    extraLis.forEach(function(li){ li.classList.toggle('on', extraOf(li).qty > 0); });
     if (!pvBox.hidden) { pvBox.textContent = buildMessage(); }
   }
 
-  items.forEach(function(li){
+  function buildMessage(){
+    var t = timeObj();
+    var L = ['[팝스키 26/27 시즌 견적 문의]'];
+    L.push('이용일: ' + (dateEl.value ? dateEl.value + ' · ' + dayName() : '미정 · ' + dayName()));
+    L.push('이용 상품: ' + PRODUCT_NAME[state.product]);
+    if (t) { L.push('이용 시간: ' + t.name + ' ' + t.range + ' (' + DUR_NAME[t.dur] + ')'); }
+    if (state.product !== 'wear') { L.push('이용 인원: 대인 ' + state.adult + '명 · 소인 ' + state.child + '명'); }
+    L.push('');
+    if (state.product !== 'wear' && state.adult > 0) {
+      L.push('· ' + PRODUCT_SHORT[state.product] + ' 대인 ' + state.adult + '명 × ' + won(perPerson('adult')) + '원 = ' + won(perPerson('adult') * state.adult) + '원');
+    }
+    if (state.product !== 'wear' && state.child > 0) {
+      L.push('· ' + PRODUCT_SHORT[state.product] + ' 소인 ' + state.child + '명 × ' + won(perPerson('child')) + '원 = ' + won(perPerson('child') * state.child) + '원');
+    }
+    extraLines().forEach(function(x){
+      if (x.price === null) { L.push('· ' + x.name + ' ' + x.qty + '개 (요금 별도 문의)'); }
+      else { L.push('· ' + x.name + ' ' + x.qty + '개 × ' + won(x.price) + '원 = ' + won(x.price * x.qty) + '원'); }
+    });
+    var consults = consultList();
+    if (consults.length) { L.push('', '함께 상담: ' + consults.join(', ')); }
+    var note = noteEl.value.trim();
+    if (note) { L.push('요청사항: ' + note.replace(/\n/g, ' / ')); }
+    L.push('');
+    L.push('예상 합계: ' + won(totalOf()) + '원 (1인 현금가 기준)');
+    var s = saveInfo();
+    if (s.normal > 0) {
+      L.push('· 에덴밸리 리프트권 정상가 ' + won(s.normal) + '원 대비 ' + won(s.save) + '원 저렴');
+    }
+    L.push('※ 표시 금액은 1인 현금가 기준 예상 금액입니다.');
+    if (t && withLift()) { L.push('※ 정설 시간(16:30–18:00)에는 리프트를 이용할 수 없습니다.'); }
+    if (consults.length) { L.push('※ 강습·버튼 스텝온 요금은 별도로 안내받아야 합니다.'); }
+    L.push('※ 예약 가능 여부는 상담으로 확인해 주세요.');
+    return L.join('\n');
+  }
+
+  dayBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      state.day = b.getAttribute('data-day');
+      dayBtns.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      dayHint.textContent = dayName() + ' 요금을 적용했습니다. 날짜를 선택하면 주중·주말이 자동 반영됩니다.';
+      render();
+    });
+  });
+
+  prodBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      state.product = b.getAttribute('data-product');
+      prodBtns.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      prodHint.textContent = PRODUCT_HINT[state.product];
+      var list = timeList();
+      state.timeId = list.length ? list[0].id : '';
+      renderTimeSeg();
+      render();
+    });
+  });
+
+  dateEl.addEventListener('change', function(){
+    if (dateEl.value) {
+      var d = new Date(dateEl.value + 'T00:00:00');
+      var w = d.getDay();
+      state.day = (w === 0 || w === 6) ? 'weekend' : 'weekday';
+      dayBtns.forEach(function(x){ x.setAttribute('aria-pressed', x.getAttribute('data-day') === state.day ? 'true' : 'false'); });
+      var wd = ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'][w];
+      dayHint.textContent = '선택한 날짜는 ' + wd + ' — ' + dayName() + ' 요금을 적용했습니다. 공휴일은 [주말·공휴일]을 직접 선택해 주세요.';
+    } else {
+      dayHint.textContent = '날짜를 선택하면 주중·주말이 자동 반영됩니다. 공휴일은 [주말·공휴일]을 직접 선택해 주세요.';
+    }
+    render();
+  });
+  noteEl.addEventListener('input', render);
+  Array.prototype.slice.call(document.querySelectorAll('input[name="consult"]')).forEach(function(c){ c.addEventListener('change', render); });
+
+  Array.prototype.slice.call(document.querySelectorAll('[data-p]')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var who = btn.getAttribute('data-p');
+      var step = parseInt(btn.getAttribute('data-step'), 10);
+      state[who] = Math.max(0, Math.min(30, state[who] + step));
+      btn.blur();
+      render();
+    });
+  });
+
+  extraLis.forEach(function(li){
     var qEl = li.querySelector('[data-qty]');
     li.querySelectorAll('[data-act]').forEach(function(btn){
       btn.addEventListener('click', function(){
-        var q = qtyOf(li) + (btn.getAttribute('data-act') === 'inc' ? 1 : -1);
-        q = Math.max(0, Math.min(99, q));
+        var q = (parseInt(qEl.textContent, 10) || 0) + (btn.getAttribute('data-act') === 'inc' ? 1 : -1);
+        var max = 30;
+        if (li.getAttribute('data-id') === 'wear' && state.product !== 'wear') {
+          max = Math.max(1, state.adult + state.child);
+        }
+        q = Math.max(0, Math.min(max, q));
         qEl.textContent = q;
         btn.blur();
         render();
@@ -1154,24 +1597,21 @@ document.documentElement.classList.add('js');
     });
   });
 
-  document.querySelectorAll('[data-people]').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      people = Math.max(1, Math.min(30, people + parseInt(btn.getAttribute('data-people'), 10)));
-      peopleVal.textContent = people;
-      btn.blur();
-      render();
-    });
-  });
-
-  dateEl.addEventListener('change', render);
-  noteEl.addEventListener('input', render);
-  document.querySelectorAll('input[name="consult"]').forEach(function(c){ c.addEventListener('change', render); });
-
   document.getElementById('qReset').addEventListener('click', function(){
-    items.forEach(function(li){ li.querySelector('[data-qty]').textContent = '0'; });
-    people = 2; peopleVal.textContent = '2';
-    dateEl.value = ''; noteEl.value = '';
-    document.querySelectorAll('input[name="consult"]').forEach(function(c){ c.checked = false; });
+    state.day = 'weekday';
+    state.product = 'package';
+    state.timeId = 'am';
+    state.adult = 2;
+    state.child = 0;
+    dayBtns.forEach(function(x){ x.setAttribute('aria-pressed', x.getAttribute('data-day') === 'weekday' ? 'true' : 'false'); });
+    prodBtns.forEach(function(x){ x.setAttribute('aria-pressed', x.getAttribute('data-product') === 'package' ? 'true' : 'false'); });
+    prodHint.textContent = PRODUCT_HINT.package;
+    extraLis.forEach(function(li){ li.querySelector('[data-qty]').textContent = '0'; });
+    dateEl.value = '';
+    noteEl.value = '';
+    dayHint.textContent = '날짜를 선택하면 주중·주말이 자동 반영됩니다. 공휴일은 [주말·공휴일]을 직접 선택해 주세요.';
+    Array.prototype.slice.call(document.querySelectorAll('input[name="consult"]')).forEach(function(c){ c.checked = false; });
+    renderTimeSeg();
     render();
     toast('선택을 초기화했어요.');
   });
@@ -1187,7 +1627,7 @@ document.documentElement.classList.add('js');
     function legacy(){
       return new Promise(function(resolve, reject){
         var ta = document.createElement('textarea');
-        ta.value = text; ta.setAttribute('readonly','');
+        ta.value = text; ta.setAttribute('readonly', '');
         ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
         document.body.appendChild(ta);
         ta.select(); ta.setSelectionRange(0, text.length);
@@ -1204,10 +1644,9 @@ document.documentElement.classList.add('js');
   }
 
   document.getElementById('btnCopy').addEventListener('click', function(){
-    if (!selected().length) { toast('먼저 필요한 렌탈 품목을 선택해 주세요.'); return; }
+    if (!hasAnything()) { toast('이용 인원이나 의류·용품 수량을 먼저 선택해 주세요.'); return; }
     var msg = buildMessage();
-    var win = null;
-    try { win = window.open(TALK, '_blank', 'noopener'); } catch(e){}
+    try { window.open(TALK, '_blank', 'noopener'); } catch(e){}
     copyText(msg).then(function(){
       toast('견적을 복사했어요. 열린 톡톡 창에 붙여넣어 주세요.');
     }).catch(function(){
@@ -1216,9 +1655,12 @@ document.documentElement.classList.add('js');
   });
 
   document.getElementById('btnSms').addEventListener('click', function(){
-    if (!selected().length) { toast('먼저 필요한 렌탈 품목을 선택해 주세요.'); return; }
+    if (!hasAnything()) { toast('이용 인원이나 의류·용품 수량을 먼저 선택해 주세요.'); return; }
     window.location.href = 'sms:' + PHONE + '?body=' + encodeURIComponent(buildMessage());
   });
+
+  renderTimeSeg();
+  render();
 
   /* ---------- address copy ---------- */
   var ADDR = '경상남도 양산시 어실로 436';
