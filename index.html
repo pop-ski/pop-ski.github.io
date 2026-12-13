@@ -357,6 +357,24 @@ textarea.input::placeholder{color:var(--slate-2)}
 .pfoot{margin-top:clamp(16px,2vw,22px);padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;line-height:1.8;color:var(--slate-2);letter-spacing:-.01em}
 .pfoot b{color:var(--ink-70);font-weight:700}
 
+/* lesson pricing */
+.plesson{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(18px,2.4vw,32px);margin-top:clamp(18px,2.2vw,26px);padding-top:clamp(18px,2.2vw,24px);border-top:1px solid var(--line-2);align-items:start}
+.plesson h4{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;font-weight:800;letter-spacing:-.02em}
+.plesson .p-note{margin-top:9px;max-width:42ch}
+.ltable{width:100%;border-collapse:collapse;border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(180deg,#fff 0%,#FCFCFD 100%);overflow:hidden}
+.ltable thead th{padding:10px 12px 8px;border-bottom:1px solid var(--line-2);font-size:10.5px;font-weight:700;letter-spacing:.04em;color:var(--slate-2);text-align:right;white-space:nowrap;vertical-align:bottom}
+.ltable thead th:first-child{text-align:left}
+.ltable thead th small{display:block;margin-top:1px;font-family:"Space Grotesk",Pretendard,sans-serif;font-size:9.5px;font-weight:600;letter-spacing:.02em;color:var(--slate-2)}
+.ltable tbody th{width:26%;padding:11px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:13px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;vertical-align:top}
+.ltable tbody th small{display:block;margin-top:2px;font-family:"Space Grotesk",Pretendard,sans-serif;font-size:9.5px;font-weight:600;letter-spacing:.02em;color:var(--slate-2)}
+.ltable tbody td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+.ltable .pr{display:flex;align-items:baseline;justify-content:flex-end;gap:5px;white-space:nowrap}
+.ltable .pr + .pr{margin-top:3px}
+.ltable .pr i{font-style:normal;font-size:10px;font-weight:600;color:var(--slate-2);letter-spacing:.02em}
+.ltable .pr b{font-family:"Space Grotesk",Pretendard,sans-serif;font-size:13px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.ltable tbody tr:last-child th,.ltable tbody tr:last-child td{border-bottom:0}
+.plesson .l-note{margin-top:9px}
+
 /* ============ quote v2 ============ */
 .qtitle{margin-top:clamp(40px,5vw,64px)}
 .qt-h{font-size:clamp(24px,2.6vw,34px);line-height:1.12;letter-spacing:-.04em;font-weight:800;color:#fff;margin-top:14px}
@@ -375,6 +393,17 @@ textarea.input::placeholder{color:var(--slate-2)}
 .fhint b{color:var(--ink);font-weight:700}
 .prow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:11px}
 .pcell{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 13px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface)}
+.lrows{display:grid;gap:10px;margin-top:12px}
+.lrow{padding:12px 13px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface);transition:border-color .2s,background .2s,box-shadow .2s}
+.lrow.on{border-color:var(--line-2);background:#fff;box-shadow:inset 3px 0 0 var(--lime)}
+.lrow-t{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.lrow-t b{font-size:13.5px;font-weight:800;letter-spacing:-.02em}
+.lrow-t span{font-size:11px;font-weight:600;color:var(--slate-2);letter-spacing:.01em}
+.lrow-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.lrow .pcell{background:#fff}
+.lsum{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:11px;padding:9px 13px;border:1px dashed var(--line-2);border-radius:var(--r-sm);font-size:12.5px;color:var(--ink-70);letter-spacing:-.01em}
+.lsum[hidden]{display:none}
+.lsum b{font-family:"Space Grotesk",Pretendard,sans-serif;font-size:13.5px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
 .pn{font-size:13.5px;font-weight:800;letter-spacing:-.02em;line-height:1.3}
 .pn span{display:block;font-family:"Space Grotesk",Pretendard,sans-serif;font-size:11px;font-weight:600;color:var(--slate);letter-spacing:.01em;margin-top:1px}
 .saving{margin-top:12px;padding:11px 13px;border:1px solid var(--line-2);border-left:4px solid var(--lime);border-radius:var(--r-sm);background:var(--surface);font-size:12.5px;line-height:1.6;color:var(--ink-70);letter-spacing:-.01em}
@@ -384,9 +413,11 @@ textarea.input::placeholder{color:var(--slate-2)}
 @media (max-width:980px){
   .ptables{grid-template-columns:1fr}
   .psplit{grid-template-columns:1fr;gap:22px}
+  .plesson{grid-template-columns:1fr;gap:14px}
 }
 @media (max-width:640px){
   .prow{grid-template-columns:1fr}
+  .lrow-grid{grid-template-columns:1fr}
   .tlist{grid-template-columns:1fr}
   .ptable{padding:14px 12px 8px}
   .segbtn{font-size:12.5px;padding:9px 12px}
@@ -691,7 +722,7 @@ textarea.input::placeholder{color:var(--slate-2)}
         <a class="btn btn-lime" href="https://talk.naver.com/WVNC1A4" target="_blank" rel="noopener">스텝온 렌탈 톡톡 문의
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg>
         </a>
-        <span class="stepon-note">버튼 스텝온과 강습 요금은 별도 문의해 주세요.</span>
+        <span class="stepon-note">버튼 스텝온 요금은 별도 문의해 주세요. 강습 요금은 요금표에서 확인할 수 있습니다.</span>
       </div>
     </div>
 
@@ -907,9 +938,41 @@ textarea.input::placeholder{color:var(--slate-2)}
             <li><span>바이저 헬멧(고글 일체형)</span><b>15,000원</b></li>
             <li><span>엉덩이 보호대</span><b>5,000원</b></li>
             <li><span>고글</span><b class="ask">요금 별도 문의</b></li>
-            <li><span>버튼 스텝온 · 강습</span><b class="ask">별도 문의</b></li>
+            <li><span>버튼 스텝온</span><b class="ask">별도 문의</b></li>
           </ul>
           <p class="p-note">의류 등급 변경 시 추가 요금이 발생합니다.</p>
+        </div>
+      </div>
+
+      <div class="plesson">
+        <div>
+          <h4>스키 · 보드 강습 <span class="p-tag">스키·보드 공통</span></h4>
+          <p class="p-note">강사 1인 강습료와 강습생 1인 등록비를 따로 계산합니다. 주중·주말 요금이 다르며, 견적 계산기의 이용일 선택에 따라 자동 적용됩니다.</p>
+        </div>
+        <div>
+          <table class="ltable">
+            <caption class="sr">스키·보드 강습 요금 — 주중·주말·공휴일</caption>
+            <thead>
+              <tr>
+                <th scope="col">강습 시간</th>
+                <th scope="col">주중</th>
+                <th scope="col">주말·공휴일</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">2시간<small>1인 기준</small></th>
+                <td><span class="pr"><i>강사</i><b>120,000원</b></span><span class="pr"><i>강습생</i><b>20,000원</b></span></td>
+                <td><span class="pr"><i>강사</i><b>150,000원</b></span><span class="pr"><i>강습생</i><b>20,000원</b></span></td>
+              </tr>
+              <tr>
+                <th scope="row">4시간<small>1인 기준</small></th>
+                <td><span class="pr"><i>강사</i><b>200,000원</b></span><span class="pr"><i>강습생</i><b>30,000원</b></span></td>
+                <td><span class="pr"><i>강사</i><b>250,000원</b></span><span class="pr"><i>강습생</i><b>30,000원</b></span></td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="p-note l-note">강습을 추가하면 강사와 강습생이 1명씩 선택됩니다. 실제 인원에 맞게 조정해 주세요.</p>
         </div>
       </div>
 
@@ -919,13 +982,13 @@ textarea.input::placeholder{color:var(--slate-2)}
     <div class="qtitle rv">
       <div class="eyebrow">Quote · 견적 계산기</div>
       <h3 class="qt-h">내게 필요한 만큼, 견적 내기.</h3>
-      <p class="qt-p">이용일·상품·시간과 인원, 의류·용품 수량을 고르면 예상 금액이 바로 나옵니다. 패키지를 고르면 에덴밸리 리프트권 정상가와 비교한 금액 차이도 함께 보여드립니다.</p>
+      <p class="qt-p">이용일·상품·시간과 인원, 의류·용품 수량, 강습을 고르면 예상 금액이 바로 나옵니다. 패키지를 고르면 에덴밸리 리프트권 정상가와 비교한 금액 차이도 함께 보여드립니다.</p>
     </div>
 
     <div class="quote-grid">
       <div class="qform rv">
         <noscript>
-          <p class="sum-note" style="display:block;padding:14px;background:#ECEEF1;border-radius:12px;color:#111214">견적 계산을 사용하려면 브라우저의 JavaScript를 켜 주세요. 26/27 시즌 요금(1인 현금가)은 리프트권+장비 패키지 기준 주중 반일 대인 46,000원·소인 39,000원, 주말·공휴일 반일 대인 54,000원·소인 46,000원이며, 의류 10,000원·헬멧 5,000원·바이저 헬멧 15,000원·엉덩이 보호대 5,000원입니다. 고글·버튼 스텝온·강습은 별도 문의해 주세요.</p>
+          <p class="sum-note" style="display:block;padding:14px;background:#ECEEF1;border-radius:12px;color:#111214">견적 계산을 사용하려면 브라우저의 JavaScript를 켜 주세요. 26/27 시즌 요금(1인 현금가)은 리프트권+장비 패키지 기준 주중 반일 대인 46,000원·소인 39,000원, 주말·공휴일 반일 대인 54,000원·소인 46,000원이며, 의류 10,000원·헬멧 5,000원·바이저 헬멧 15,000원·엉덩이 보호대 5,000원입니다. 스키·보드 강습은 2시간 강사 1인 주중 120,000원·주말·공휴일 150,000원에 강습생 1인 20,000원, 4시간 강사 1인 주중 200,000원·주말·공휴일 250,000원에 강습생 1인 30,000원입니다. 고글·버튼 스텝온은 별도 문의해 주세요.</p>
         </noscript>
 
         <div class="qblock first">
@@ -1030,8 +1093,58 @@ textarea.input::placeholder{color:var(--slate-2)}
         </div>
 
         <div class="qblock">
+          <h3 class="qk">스키·보드 강습 <em>선택 · 2시간 / 4시간</em></h3>
+          <p class="fhint" style="margin-top:4px">강습을 추가하면 강사와 강습생이 1명씩 선택됩니다. 실제 인원에 맞게 조정해 주세요.</p>
+          <div class="lrows">
+            <div class="lrow" data-lk="l2">
+              <div class="lrow-t"><b>2시간 강습</b><span>스키·보드 공통</span></div>
+              <div class="lrow-grid">
+                <div class="pcell">
+                  <div class="pn">강사 수<span id="fee-l2">1인 강습료 120,000원</span></div>
+                  <div class="stepper">
+                    <button type="button" class="sbtn" data-lk="l2" data-who="ins" data-step="-1" aria-label="2시간 강습 강사 수 줄이기">−</button>
+                    <span class="pval" id="val-l2-ins" aria-live="polite">0</span>
+                    <button type="button" class="sbtn" data-lk="l2" data-who="ins" data-step="1" aria-label="2시간 강습 강사 수 늘리기">+</button>
+                  </div>
+                </div>
+                <div class="pcell">
+                  <div class="pn">강습생 수<span>1인 등록비 20,000원</span></div>
+                  <div class="stepper">
+                    <button type="button" class="sbtn" data-lk="l2" data-who="stu" data-step="-1" aria-label="2시간 강습 강습생 수 줄이기">−</button>
+                    <span class="pval" id="val-l2-stu" aria-live="polite">0</span>
+                    <button type="button" class="sbtn" data-lk="l2" data-who="stu" data-step="1" aria-label="2시간 강습 강습생 수 늘리기">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="lrow" data-lk="l4">
+              <div class="lrow-t"><b>4시간 강습</b><span>스키·보드 공통</span></div>
+              <div class="lrow-grid">
+                <div class="pcell">
+                  <div class="pn">강사 수<span id="fee-l4">1인 강습료 200,000원</span></div>
+                  <div class="stepper">
+                    <button type="button" class="sbtn" data-lk="l4" data-who="ins" data-step="-1" aria-label="4시간 강습 강사 수 줄이기">−</button>
+                    <span class="pval" id="val-l4-ins" aria-live="polite">0</span>
+                    <button type="button" class="sbtn" data-lk="l4" data-who="ins" data-step="1" aria-label="4시간 강습 강사 수 늘리기">+</button>
+                  </div>
+                </div>
+                <div class="pcell">
+                  <div class="pn">강습생 수<span>1인 등록비 30,000원</span></div>
+                  <div class="stepper">
+                    <button type="button" class="sbtn" data-lk="l4" data-who="stu" data-step="-1" aria-label="4시간 강습 강습생 수 줄이기">−</button>
+                    <span class="pval" id="val-l4-stu" aria-live="polite">0</span>
+                    <button type="button" class="sbtn" data-lk="l4" data-who="stu" data-step="1" aria-label="4시간 강습 강습생 수 늘리기">+</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="lsum" id="lessonSum" hidden>강습 합계 <b id="lessonSumVal">0원</b></p>
+        </div>
+
+        <div class="qblock">
           <h3 class="qk">함께 상담 <em>선택</em></h3>
-          <p class="fhint" style="margin-top:4px">강습·버튼 스텝온 요금은 예상 금액에 포함되지 않습니다.</p>
+          <p class="fhint" style="margin-top:4px">스키·보드 강습 종류와 버튼 스텝온 희망 여부를 함께 전달합니다. 버튼 스텝온 요금은 별도 문의입니다.</p>
           <div class="chips">
             <label class="chk"><input type="checkbox" name="consult" value="스키 강습"><span class="chip">스키 강습</span></label>
             <label class="chk"><input type="checkbox" name="consult" value="보드 강습"><span class="chip">보드 강습</span></label>
@@ -1059,7 +1172,7 @@ textarea.input::placeholder{color:var(--slate-2)}
         <p class="sum-cond" id="sumCond"></p>
         <ul class="bk" id="breakdown"></ul>
         <p class="saving" id="savingRow" hidden>에덴밸리 리프트권 정상가 <span class="nrm" id="normalVal">0원</span> 대비 <b id="saveVal">0원</b> 저렴합니다.</p>
-        <p class="empty" id="emptyNote">이용 인원이나 의류·용품 수량을 선택하면 예상 금액이 바로 나와요.</p>
+        <p class="empty" id="emptyNote">이용 인원이나 의류·용품, 강습을 선택하면 예상 금액이 바로 나와요.</p>
 
         <button type="button" class="btn btn-lime full" id="btnCopy">견적 복사 후 톡톡 문의하기</button>
         <p class="tny">버튼을 누르면 견적이 복사되고 톡톡으로 이동합니다. 대화창에 붙여넣어 보내주세요.</p>
@@ -1090,7 +1203,7 @@ textarea.input::placeholder{color:var(--slate-2)}
       <article class="lcard rv">
         <div class="lno dsp">01</div>
         <h3>스키·보드 강습</h3>
-        <p>희망하는 종목과 참여 인원, 경험 여부를 바탕으로 가능한 강습 일정과 구성을 확인하세요.</p>
+        <p>스키·보드 강습은 2시간과 4시간으로 운영합니다. 강사 1인 강습료는 주중 2시간 120,000원·4시간 200,000원, 주말·공휴일 2시간 150,000원·4시간 250,000원이고, 강습생 1인 등록비는 2시간 20,000원·4시간 30,000원입니다. 견적 계산기에서 인원을 넣어 예상 금액을 확인해 보세요.</p>
         <div class="lbar"></div>
       </article>
       <article class="lcard rv" style="--d:90ms">
@@ -1197,11 +1310,11 @@ textarea.input::placeholder{color:var(--slate-2)}
       </details>
       <details class="faq-item">
         <summary>스키와 보드 강습도 가능한가요? <span class="ico" aria-hidden="true"></span></summary>
-        <p class="faq-a">스키와 스노보드 강습을 운영합니다. 희망 날짜와 참여 인원, 경험 여부를 바탕으로 가능한 강습 일정과 구성을 확인해 주세요.</p>
+        <p class="faq-a">스키와 스노보드 강습을 운영합니다. 2시간 강습은 강사 1인 주중 120,000원·주말·공휴일 150,000원에 강습생 1인 등록비 20,000원, 4시간 강습은 강사 1인 주중 200,000원·주말·공휴일 250,000원에 강습생 1인 등록비 30,000원입니다. 견적 계산기에서 인원을 넣어 예상 금액을 확인하고, 희망 날짜와 경험 여부를 함께 알려주세요.</p>
       </details>
       <details class="faq-item">
         <summary>렌탈·리프트권 요금은 어디서 보나요? <span class="ico" aria-hidden="true"></span></summary>
-        <p class="faq-a">견적 내기에서 26/27 시즌 요금표와 견적 계산기를 함께 볼 수 있습니다. 리프트권+장비 패키지는 주중 반일 대인 46,000원·소인 39,000원, 주말·공휴일 반일 대인 54,000원·소인 46,000원이고, 의류 10,000원·헬멧 5,000원·바이저 헬멧 15,000원·엉덩이 보호대 5,000원은 별도입니다. 강습과 버튼 스텝온은 함께 상담에서 선택해 문의해 주세요.</p>
+        <p class="faq-a">견적 내기에서 26/27 시즌 요금표와 견적 계산기를 함께 볼 수 있습니다. 리프트권+장비 패키지는 주중 반일 대인 46,000원·소인 39,000원, 주말·공휴일 반일 대인 54,000원·소인 46,000원이고, 의류 10,000원·헬멧 5,000원·바이저 헬멧 15,000원·엉덩이 보호대 5,000원은 별도입니다. 강습은 2시간 강사 1인 주중 120,000원·주말·공휴일 150,000원에 강습생 1인 20,000원, 4시간 강사 1인 주중 200,000원·주말·공휴일 250,000원에 강습생 1인 30,000원이며, 버튼 스텝온은 별도 문의해 주세요.</p>
       </details>
       <details class="faq-item">
         <summary>주차와 대중교통 이용이 가능한가요? <span class="ico" aria-hidden="true"></span></summary>
@@ -1302,6 +1415,11 @@ document.documentElement.classList.add('js');
     }
   };
   var NORMAL = { half: { adult: 55000, child: 44000 }, full: { adult: 77000, child: 62000 } };
+  var LESSON = {
+    l2: { name: '2시간', weekday: { fee: 120000, reg: 20000 }, weekend: { fee: 150000, reg: 20000 } },
+    l4: { name: '4시간', weekday: { fee: 200000, reg: 30000 }, weekend: { fee: 250000, reg: 30000 } }
+  };
+  var LESSON_KEYS = ['l2', 'l4'];
   var TIMES = {
     lift: [
       { id: 'am',    name: '오전권',     range: '10:00–14:00', dur: 'half' },
@@ -1331,7 +1449,8 @@ document.documentElement.classList.add('js');
     wear: '리프트권·장비 없이 의류와 용품만 빌려요. 수량으로 금액이 계산됩니다.'
   };
 
-  var state = { day: 'weekday', product: 'package', timeId: 'am', adult: 2, child: 0 };
+  var state = { day: 'weekday', product: 'package', timeId: 'am', adult: 2, child: 0,
+                lesson: { l2: { ins: 0, stu: 0 }, l4: { ins: 0, stu: 0 } } };
 
   var dayBtns = Array.prototype.slice.call(document.querySelectorAll('[data-day]'));
   var prodBtns = Array.prototype.slice.call(document.querySelectorAll('[data-product]'));
@@ -1357,6 +1476,9 @@ document.documentElement.classList.add('js');
   var pvBox = document.getElementById('pvBox');
   var pvToggle = document.getElementById('pvToggle');
   var extraLis = Array.prototype.slice.call(document.querySelectorAll('#extras .item'));
+  var lessonBtns = Array.prototype.slice.call(document.querySelectorAll('[data-lk][data-who]'));
+  var lessonSum = document.getElementById('lessonSum');
+  var lessonSumVal = document.getElementById('lessonSumVal');
 
   function won(n){ return n.toLocaleString('ko-KR'); }
   function dayName(){ return state.day === 'weekend' ? '주말·공휴일' : '주중'; }
@@ -1388,10 +1510,31 @@ document.documentElement.classList.add('js');
   function extraTotal(){
     return extraLines().reduce(function(sum, x){ return sum + (x.price || 0) * x.qty; }, 0);
   }
-  function totalOf(){ return liftTotal() + extraTotal(); }
+  function lessonRate(k){ return LESSON[k][state.day]; }
+  function lessonLines(){
+    var out = [];
+    LESSON_KEYS.forEach(function(k){
+      var L = LESSON[k], q = state.lesson[k], r = lessonRate(k);
+      if (q.ins > 0) { out.push({ label: '스키·보드 강습 ' + L.name + ' 강사', qty: q.ins, unit: r.fee, total: q.ins * r.fee }); }
+      if (q.stu > 0) { out.push({ label: '스키·보드 강습 ' + L.name + ' 강습생', qty: q.stu, unit: r.reg, total: q.stu * r.reg }); }
+    });
+    return out;
+  }
+  function lessonTotal(){
+    return lessonLines().reduce(function(sum, x){ return sum + x.total; }, 0);
+  }
+  function lessonCond(){
+    var parts = [];
+    LESSON_KEYS.forEach(function(k){
+      var q = state.lesson[k];
+      if (q.ins > 0 || q.stu > 0) { parts.push(LESSON[k].name + ' 강사 ' + q.ins + '·강습생 ' + q.stu); }
+    });
+    return parts.join(' / ');
+  }
+  function totalOf(){ return liftTotal() + extraTotal() + lessonTotal(); }
   function hasAnything(){
     var people = state.product !== 'wear' && (state.adult + state.child > 0);
-    return people || extraLines().length > 0;
+    return people || extraLines().length > 0 || lessonTotal() > 0;
   }
   function normalTotal(){
     var t = timeObj();
@@ -1437,6 +1580,26 @@ document.documentElement.classList.add('js');
     }
   }
 
+  function renderLesson(){
+    lessonBtns.forEach(function(btn){
+      var k = btn.getAttribute('data-lk'), who = btn.getAttribute('data-who');
+      if (btn.getAttribute('data-step') === '-1') { btn.disabled = state.lesson[k][who] === 0; }
+    });
+    LESSON_KEYS.forEach(function(k){
+      var q = state.lesson[k];
+      var iv = document.getElementById('val-' + k + '-ins'), sv = document.getElementById('val-' + k + '-stu');
+      if (iv) { iv.textContent = q.ins; }
+      if (sv) { sv.textContent = q.stu; }
+      var feeEl = document.getElementById('fee-' + k);
+      if (feeEl) { feeEl.textContent = '1인 강습료 ' + won(lessonRate(k).fee) + '원'; }
+      var row = document.querySelector('.lrow[data-lk="' + k + '"]');
+      if (row) { row.classList.toggle('on', q.ins > 0 || q.stu > 0); }
+    });
+    var lt = lessonTotal();
+    if (lessonSum) { lessonSum.hidden = lt <= 0; }
+    if (lessonSumVal) { lessonSumVal.textContent = won(lt) + '원'; }
+  }
+
   function render(){
     var t = timeObj();
     var showLift = state.product !== 'wear';
@@ -1465,6 +1628,9 @@ document.documentElement.classList.add('js');
     extraLines().forEach(function(x){
       lines.push({ label: x.name + ' × ' + x.qty, price: x.price === null ? null : x.price * x.qty });
     });
+    lessonLines().forEach(function(x){
+      lines.push({ label: x.label + ' × ' + x.qty, price: x.total });
+    });
     lines.forEach(function(l){
       var li = document.createElement('li');
       var s = document.createElement('span');
@@ -1492,9 +1658,11 @@ document.documentElement.classList.add('js');
     var cond = dayName();
     if (t) { cond += ' · ' + t.name + ' ' + t.range; }
     cond += state.product === 'wear' ? ' · 의류·용품만' : ' · 대인 ' + state.adult + ' / 소인 ' + state.child;
+    if (lessonCond()) { cond += ' · 강습 ' + lessonCond(); }
     sumCond.textContent = cond;
 
     extraLis.forEach(function(li){ li.classList.toggle('on', extraOf(li).qty > 0); });
+    renderLesson();
     if (!pvBox.hidden) { pvBox.textContent = buildMessage(); }
   }
 
@@ -1516,6 +1684,9 @@ document.documentElement.classList.add('js');
       if (x.price === null) { L.push('· ' + x.name + ' ' + x.qty + '개 (요금 별도 문의)'); }
       else { L.push('· ' + x.name + ' ' + x.qty + '개 × ' + won(x.price) + '원 = ' + won(x.price * x.qty) + '원'); }
     });
+    lessonLines().forEach(function(x){
+      L.push('· ' + x.label + ' ' + x.qty + '명 × ' + won(x.unit) + '원 = ' + won(x.total) + '원');
+    });
     var consults = consultList();
     if (consults.length) { L.push('', '함께 상담: ' + consults.join(', ')); }
     var note = noteEl.value.trim();
@@ -1528,7 +1699,7 @@ document.documentElement.classList.add('js');
     }
     L.push('※ 표시 금액은 1인 현금가 기준 예상 금액입니다.');
     if (t && withLift()) { L.push('※ 정설 시간(16:30–18:00)에는 리프트를 이용할 수 없습니다.'); }
-    if (consults.length) { L.push('※ 강습·버튼 스텝온 요금은 별도로 안내받아야 합니다.'); }
+    if (consults.length && consults.indexOf('버튼 스텝온') > -1) { L.push('※ 버튼 스텝온 요금은 별도로 안내받아야 합니다.'); }
     L.push('※ 예약 가능 여부는 상담으로 확인해 주세요.');
     return L.join('\n');
   }
@@ -1597,6 +1768,22 @@ document.documentElement.classList.add('js');
     });
   });
 
+  lessonBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var k = btn.getAttribute('data-lk'), who = btn.getAttribute('data-who');
+      var step = parseInt(btn.getAttribute('data-step'), 10);
+      var q = state.lesson[k];
+      if (step > 0 && q.ins === 0 && q.stu === 0) {
+        q.ins = 1; q.stu = 1;
+      } else {
+        q[who] = Math.max(0, Math.min(30, q[who] + step));
+        if (who === 'ins' && q.ins === 0) { q.stu = 0; }
+      }
+      btn.blur();
+      render();
+    });
+  });
+
   document.getElementById('qReset').addEventListener('click', function(){
     state.day = 'weekday';
     state.product = 'package';
@@ -1607,6 +1794,7 @@ document.documentElement.classList.add('js');
     prodBtns.forEach(function(x){ x.setAttribute('aria-pressed', x.getAttribute('data-product') === 'package' ? 'true' : 'false'); });
     prodHint.textContent = PRODUCT_HINT.package;
     extraLis.forEach(function(li){ li.querySelector('[data-qty]').textContent = '0'; });
+    LESSON_KEYS.forEach(function(k){ state.lesson[k].ins = 0; state.lesson[k].stu = 0; });
     dateEl.value = '';
     noteEl.value = '';
     dayHint.textContent = '날짜를 선택하면 주중·주말이 자동 반영됩니다. 공휴일은 [주말·공휴일]을 직접 선택해 주세요.';
