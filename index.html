@@ -1672,7 +1672,7 @@ document.documentElement.classList.add('js');
     L.push('이용일: ' + (dateEl.value ? dateEl.value + ' · ' + dayName() : '미정 · ' + dayName()));
     L.push('이용 상품: ' + PRODUCT_NAME[state.product]);
     if (t) { L.push('이용 시간: ' + t.name + ' ' + t.range + ' (' + DUR_NAME[t.dur] + ')'); }
-    if (state.product !== 'wear') { L.push('이용 인원: 대인 ' + state.adult + '명 · 소인 ' + state.child + '명'); }
+    if (state.product !== 'wear' && (state.adult + state.child) > 0) { L.push('이용 인원: 대인 ' + state.adult + '명 · 소인 ' + state.child + '명'); }
     L.push('');
     if (state.product !== 'wear' && state.adult > 0) {
       L.push('· ' + PRODUCT_SHORT[state.product] + ' 대인 ' + state.adult + '명 × ' + won(perPerson('adult')) + '원 = ' + won(perPerson('adult') * state.adult) + '원');
